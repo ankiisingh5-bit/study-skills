@@ -34,13 +34,33 @@ description: 'Outlier AI par Hindi annotation, Live S2S voice project, interview
   Dusre ki awaaz/recording chalana account khatra hai.
 
 ## Interview taiyaari
-- ~20 minute, laptop/desktop, sirf Chrome/Edge, camera+mic, phone
-  nahi chalega. Ek baithak me poora karo, shaant jagah, roshni chehre par.
-- Sawal: apna kaam/din, bhasha, padhai, do option tulna, prompt par
-  judge karna, text ki galti. Follow-up bhi aata hai — ratta nahi,
-  asal baat seedhi bhasha me, dheere aur saaf.
-- Hindi parichay taiyaar rakho + 2-4 chhoti English line. Samajh na
-  aaye to vinamrata se dobara poochho.
+- ~20 minute, laptop/desktop, sirf Chrome/Edge, camera+mic+screen
+  share teeno ON, phone nahi chalega. Ek baithak me poora karo,
+  shaant jagah, roshni chehre par, chehra screen par dikhe.
+- Pehle chhota likhit kaam aa sakta hai (do description me fark ki
+  list, timer chalta rehta hai). Fark likho to har line me A/B
+  alag batao; sirf ek me di detail bhi fark hai; dono me ek jaisa
+  mat likho.
+- Sawal kism: abhi ka kaam + aam din kram se, bhasha + English
+  kab seekhi, padhai + ek asal anubhav, do option tulna karke
+  manana, prompt par judge karna, text ki galti. Sawal badal
+  sakte hain.
+- Follow-up niyam: golmol jawab par wahi sawal 2-3 baar aur
+  aata hai jab tak asal misaal na mile. Jawab dhancha har sawal
+  par: seedha jawab 1 line -> asal misaal -> natija 1 line,
+  30-60 second. Pehle jawab me hi misaal do.
+- Copy-paste bilkul mana (usi page ka text bhi), AI/bahar ki
+  madad mana, baar-baar side mat dekho.
+- Setup fail sabse aam: mic dusre app ke paas = khaali recording
+  = fail; net gaya/camera band = fail. Pehle mic record karke
+  suno, permission Allow karo, charger laga, phone silent.
+- Dheere bolo, vakya poora karo; accent par number nahi, saaf
+  samajh par milte hain. English sach bolo — seekh rahe ho.
+  Hindi parichay + 2-4 chhoti English line taiyaar rakho. Samajh
+  na aaye to vinamrata se dobara poochho.
+- Retake niyam saaf nahi — pehli baar ko aakhri maan kar taiyaari
+  karo. Practice pack: ~/workspace/your_files/outlier-interview-practice.md
+  (20 sawal dhanche ke saath).
 - Email me deadline na ho to deadline mat banao; salah alag, sach alag.
 
 ## Task quality — kaam rokne ka tareeka
