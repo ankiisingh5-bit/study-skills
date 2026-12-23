@@ -35,3 +35,44 @@ description: 'Paper trading ki roz ki report aur backtest replay sahi tareeke se
 - Creator/reel ke daave pehle jaancho: asli hai ya funnel/hype.
   Wealth-flex aur guarantee wale daave chhodo, tareeka seekho.
 - Din ke beech niyam mat badlo. Badlaav sirf din ke baad, haan ke saath.
+
+## Candle, level, volume padhna (24 Dec 2026 seekh)
+- Breakout band (close) candle se maano, wick se nahi. Level ke paar
+  wick + wapas andar close = sweep/rejection. Badi body = iraada saaf,
+  chhoti body + lambi wick = ladai. Candle akeli signal nahi — level +
+  candle + volume teeno milein tab setup.
+- Level zone hai, line nahi: PDH/PDL/PDC, opening range 9:15–9:30,
+  VWAP, swing high/low, gol number, range ka 50%. VWAP disha filter:
+  upar sirf CALL soch, neeche sirf PUT; VWAP ke aas-paas katna = range din.
+- Spot index ka volume nahi hota, futures volume dekho; tulna usi samay
+  ke aam volume se. Breakout par ~1.5–2x volume = jaan; kam volume
+  breakout aksar wapas. Pullback par volume ghate, continuation par badhe.
+- OI/PCR/max-pain sirf tasdeeq, entry ka kaaran kabhi nahi.
+- Retest tareeka: close se break → wapas level → level pakde + VWAP
+  sahi taraf → entry, SL level ke paar chhota. Chase kabhi nahi.
+  Range din ORB dono taraf dhokha deta hai (23 Dec 2026 apna saboot).
+  Naya filter engine me observe/backtest + haan ke baad hi.
+
+## Greeks aur strike (buyer ke liye)
+- Delta ATM ~0.5; intraday ATM/halki ITM, door OTM lottery. Strike
+  premium se nahi delta + SL points se chuno.
+- Theta buyer ka roz ka kiraya, expiry paas tez — time stop 30–45 min.
+  Gamma expiry din ATM par sabse zyada, slippage bhi wahi sabse zyada.
+  IV crush: event ke baad sahi disha me bhi premium gir sakta hai.
+- Lot size jaanch kar likho (Dec 2026: Nifty 65 weekly Tue expiry,
+  BankNifty 30 monthly last Tue). Charges net me jodo (options STT
+  sell premium 0.15%, 1 Apr 2026 se); gross munafa report mat karo.
+
+## Risk aur position size
+- Lots = rupee-risk ÷ (SL premium points × lot size), neeche round.
+  Size pehle, entry baad me. 1 lot bhi capital ke hisaab se bada ho
+  sakta hai — SL points chhota setup aur kam trade hi raasta hai.
+- R-multiple aur expectancy dekho, sirf jeet-dar nahi. 1:2 par
+  charges se pehle breakeven jeet-dar 33.3%.
+- Din ka stop capital ke % me likho; seema aam 2–3% se badi ho to
+  report me sach batao, niyam haan ke bina mat badlo.
+- SEBI sach yaad rakho: FY22–FY24 93% individual F&O trader nuksan me.
+  Paper gate isiliye hai. Guarantee kabhi nahi.
+- Journal har trade: level, candle close/wick, VWAP taraf, volume
+  tulna, delta/strike, SL points + rupee-risk, charges baad net, R.
+  Log me jo nahi, report me wo mat banao.
