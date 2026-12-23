@@ -68,3 +68,32 @@ description: 'Outlier AI par Hindi annotation, Live S2S voice project, interview
   se onboarding karwane wala jaal hai. ID/selfie sirf dashboard ke
   andar do.
 - Training/software/deposit ke naam paisa maange = jaal, turant ruko.
+
+## GitHub repository seekh (24 Dec 2026, jaanch ke saath)
+Sab sirf practice/taiyaari ke liye — asal task/interview par AI/tool
+kabhi nahi, task content bahar kabhi nahi. Kuch install karne se
+pehle code padho, ANKIT ki haan lo, API key/account kabhi mat do.
+- **audacity/audacity** (GPLv3, ~19,400 taare, Dec 2026 push) — mic
+  test, apni recording sunna, level/shor dekhna. Interview taiyaari
+  ka pehla auzaar.
+- **ggml-org/whisper.cpp** (MIT, ~56,000 taare) aur
+  **SYSTRAN/faster-whisper** (MIT, ~27,600 taare) — apni Hindi
+  recording transcription se uchchaaran saafai jaanch. Naam/ank me
+  galti aati hai; asal task audio kabhi mat daalo.
+- **alphacep/vosk-api** (Apache-2.0, 15,312 taare) — offline Hindi
+  chhota model, halka practice raasta.
+- **snakers4/silero-vad** (MIT, ~10,959 taare) — practice recording
+  me chuppi/bolna naapna. **Rikorose/DeepFilterNet** (MIT/Apache,
+  ~5,300 taare) — practice shor saaf karke sunna; asal jagah shaant
+  kamra hi ilaaj hai, filter ka bharosa nahi.
+- **AI4Bharat/Indic-TTS** (MIT) — sahi Hindi uchchaaran sun kar
+  practice. **AI4Bharat/IndicTrans2** (MIT, 510 taare, HF gated) —
+  Hindi-English samajh ka idea; token/account bina haan ke nahi,
+  task text kabhi nahi.
+- **HumanSignal/label-studio** (Apache-2.0, ~29,000 taare) aur
+  **doccano/doccano** (MIT, ~10,800 taare) — nakli data par
+  rating/wajah likhne ki practice. **argilla-io/argilla**
+  (Apache-2.0, 5,247 taare, maintenance mode) — preference task ka
+  dhancha samajhna.
+- Mana: voice cloning repository, AI se wajah likhwane wale tool,
+  auto-task bot, gated model token, asal task data kisi tool me.
