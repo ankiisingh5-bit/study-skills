@@ -47,3 +47,46 @@ description: 'Work-from-home freelancing application, profile, CV aur client kaa
 - Kamai ka andaaza hamesha andaaza kaho, guarantee kabhi nahi.
   Samay/kamai ka hisaab akele insaan ka nahi, saath kaam karne wale
   AI sahayak ko jod kar lagao.
+
+## Rate ka sach (Dec 2026 andaaze, guarantee nahi)
+- Data entry Upwork median ~$13/ganta, band $10-20; sirf typing sabse
+  sasta tier, cleanup/formatting beech me, AI data preparation upar.
+  $3/ganta se neeche wala kaam chhodo.
+- Hindi annotation India: Outlier up to $7.50, TELUS ~$8, RWS $4-5
+  ganta. "Up to" upar ki seema hai; project ruk bhi sakta hai, ek
+  platform par bharosa kabhi nahi.
+- Excel specialist (XLOOKUP/PivotTable) $20-50 band; VA $10-30 band.
+  VLOOKUP/Pivot wala kaam data-entry rate par mat becho.
+- Upwork 10% fee + Connects ka kharcha rate me jod kar socho.
+
+## Excel VA skill kram
+Table -> IF/SUMIFS/COUNTIFS -> XLOOKUP (VLOOKUP me FALSE exact) ->
+TRIM/PROPER/Text-to-Columns/duplicate -> PivotTable -> chart/dashboard
+-> Power Query Refresh. Muft seekh Excel for web/Google Sheets se;
+messy list saaf karke portfolio sample banao.
+
+## Hindi annotation quality
+- Guideline poori padho; rating ki wajah apne shabd me, jahan AI mana
+  hai wahan AI se kabhi mat likhwao.
+- Ek jaise case me ek jaisa faisla; wajah me guideline point do.
+- Jaldi se accuracy giri to project band — quality hi kaam rokta hai.
+
+## Upwork profile/proposal
+- Title niche + number (typing speed, tools, Hindi native); overview
+  natija + teen bullet; 12-15 skill tag; sirf khatm kaam portfolio me.
+- Proposal 150 shabd ke andar: client ki pareshani pehli line, ek
+  number-wala saboot, aakhir me ek sawal. Generic proposal kabhi nahi.
+- Chun kar bid: payment-verified client, 5-20 proposal wali posting,
+  budget band ke andar. Connects paisa hai, barbaad mat karo.
+- Pehle 2-3 client review ke liye rate thoda neeche, phir badhao.
+
+## Scam jaanch — turant ruko
+- Contract se pehle Telegram/WhatsApp, training/software/equipment ke
+  naam paisa, check bhej kar kharid/paisa aage, platform bahar payment,
+  bina funded milestone kaam, login/account kiraya, ID/bank chat me,
+  software install — sab mana, flag karo. Asli client paisa nahi maangta.
+
+## Delivery jaanch (client kaam perfect)
+1. Spec likhit pakki. 2. Sample pehle. 3. Total/duplicate/khaali/
+format/spelling khud jaancho. 4. Saaf file naam + ek line README.
+5. Samay se pehle do, der ho to pehle batao.
