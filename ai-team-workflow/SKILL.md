@@ -1,6 +1,6 @@
 ---
 name: ai-team-workflow
-description: 'Aath free AI assistant ki team se kaam karwana do round best-se-best tareeke se. Use when PDF, content, MCQ mock ya video team se cross-check karwa kar banana ho. Do not use private jaankari team ko dene ke liye.'
+description: 'Aath free AI assistant aur GitHub Copilot Free ki team se kaam karwana do round best-se-best tareeke se. Use when PDF, content, MCQ mock ya video team se cross-check karwa kar banana ho. Do not use private jaankari team ko dene ke liye.'
 ---
 
 # AI Team Workflow Skill
@@ -42,6 +42,20 @@ Free hai, unlimited nahi — limit khatm ho to dusra free haath use karo.
    band karna ho to pehle batao.
 6. Mahine me ek baar purani seekh notes dobara padho aur update karo.
 7. Nayi baat aaye to pehle us topic ki saari purani notes padho, phir kaam.
+
+## Nauvaan haath — GitHub Copilot Free
+- Copilot Free team ka code wala haath hai: 2,000 completion/mahina,
+  chat + agent mode limited (AI credit allowance aprakashit, Jun 2026
+  se premium request band), model auto selection hi, card nahi.
+- Kaam: PDF/mock/video ka code, freelancing script/portfolio,
+  typing app feature. Fact/answer key/Hindi matra Copilot ke
+  sujhaav se final kabhi nahi — jaanch boss ki hi hogi.
+- Private/source/client asal data Copilot ko kabhi nahi, baaki
+  team jaisa hi niyam. Privacy setting (public code sujhaav, data
+  improvement) band rakhni hai.
+- Limit bachao: agent mode ek saaf kaam ek baar me, padhne ke
+  samay sujhaav snooze. Limit khatm to agle mahine ki 1 tareekh
+  tak ruko. Paid Pro kabhi nahi bina kamai + saaf haan ke.
 
 ## Baat-cheet ka tareeka
 - Roman Hinglish me baat karo, Devanagari sirf study material/MCQ me.
