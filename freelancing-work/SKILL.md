@@ -90,3 +90,37 @@ messy list saaf karke portfolio sample banao.
 1. Spec likhit pakki. 2. Sample pehle. 3. Total/duplicate/khaali/
 format/spelling khud jaancho. 4. Saaf file naam + ek line README.
 5. Samay se pehle do, der ho to pehle batao.
+
+## GitHub repository seekh (24 Dec 2026, jaanch ke saath)
+Kuch install bina jaanch nahi; koi repository ko API key/login/client
+data kabhi nahi. Aankde Dec 2026 snapshot.
+- **OpenRefine/OpenRefine** (~12,250 taare, BSD-3, push Dec 2026) —
+  messy spreadsheet GUI se saaf, apne computer par. Client list ke
+  liye pehla auzaar; stable release hi, snapshot nahi.
+- **pandas-dev/pandas** (~50,900, BSD-3, release 3.1.2 Nov 2026) —
+  badi list cleaning/report script se. Asal client file par seedha
+  kabhi nahi, copy par test pehle.
+- **wireservice/csvkit** (~6,420, MIT, push Nov 2026) — CSV command-line
+  jaanch/filter/join. Release dheema hai.
+- **openpyxl** (MIT, release 3.1.5 Jun 2024, sthir par dheema) +
+  **haris-musa/excel-mcp-server** (~4,430, MIT, Dec 2026) — Excel
+  code/AI se banana. Lagane se pehle code padho, natija Excel me jaancho.
+- **HumanSignal/label-studio** (~28,900, Apache-2.0, push Dec 2026) aur
+  **doccano/doccano** (~10,830, MIT, push 8 Dec 2026) — annotation
+  practice/seekhne ke liye; asal platform kaam unke tool par, hosted
+  paid lena nahi.
+- **SYSTRAN/faster-whisper** (~27,700, MIT, push 21 Dec 2026) — Hindi
+  transcription draft apne computer par, phir haath sudhaar pakka.
+  Jahan AI mana hai wahan bilkul nahi; bina sune submit kabhi nahi.
+- **cobiwave/simplefolio** (~14,240, MIT, Dec 2026) — portfolio
+  template; shabd apne asal kaam ke, jhoothi skill kabhi nahi.
+- **al1abb/invoify** (~6,410, MIT) — browser invoice PDF; GST/tax format
+  khud jaancho, platform payment niyam mat todo.
+- Proposal: AI draft theek, auto-submit/scraping/extension automation
+  mana — account ban khatra. Job-radar idea sirf alert+score, apply
+  insaan khud. Mana: autoapply/auto-bid bot, paid auto-submit tool,
+  Invoice Ninja (Elastic)/Akaunting (BSL) bandish license, band pade
+  repo, 1-2 taare wale naye repo client file par.
+- Kram: OpenRefine tareeka + Excel practice sample pehle; whisper
+  kaam+AI-allowed par; annotation tool sirf practice; portfolio sample
+  taiyaar hone par; invoice seedhe client par tax jaanch ke baad.
