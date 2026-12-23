@@ -131,6 +131,82 @@ Bina ANKIT check publish kabhi nahi. Free tools only.
 - Lakshya zameeni: pehle saal $200-300/mahina, phir seedhi upar.
   Exam/job pehle, page uske saath.
 
+## $1,000 pehle saal ka sachha raasta (ANKIT lakshya, 24 Dec 2026)
+- Matlab saal bhar kul $1,000 (~₹83,000-90,000 andaaza, rate badalta hai),
+  har mahina $1,000 nahi. Ausat ~$83/mahina — $200-300/mahina wale purane
+  lakshya se chhota hai, isliye zameen par hai, pakka bilkul nahi.
+  Sach: 46% full-time creator $1,000/saal se bhi kam kamate hain
+  (Linktree survey) — bina system ke ye lakshya bhi chookta hai.
+- Maths ke teen raaste (koi ek ya mila-jula): (1) 4 nano deal × $250
+  (US median Reel fee, Aspire 2026; ~80% deal $300 se neeche, Collabstr
+  2026 — isliye 5-7 chhote deal ka hisaab rakho, 4 pakke mat maano);
+  (2) 7-10 UGC video × $100-150 beginner rate (followers bina bikta hai,
+  par brand dhoondhna/pitch khud karna padega); (3) digital product
+  $27 × 37 sale ya $10 × 100 sale (pehle audience/email list chahiye,
+  isliye ye saal ke dusre hisse ka raasta hai).
+- Samay ka naksha (andaaza, vaada nahi): mahina 1-3 (Feb-Apr 2027)
+  roz reel, format seekhna, paisa shunya maano; mahina 4-6 pehle
+  1-2 chhote deal/UGC ki koshish jab median views dikhne lagein;
+  mahina 7-12 deal dohraana + chhota product/email funnel. Kul $1,000
+  saal ke aakhiri hisse me banta hai, pehle mahino me nahi.
+- Shart jo paisa laati hai: roz reel bina ruke, sends wala hook,
+  50 reel baad format ka faisla, media kit + pitch sheet mahina 3 se
+  taiyaar, har hafte 5-10 fit brand ko pitch (sirf reel daal kar
+  brand ke aane ka intezaar = paisa nahi). Payment 30-60 din late
+  aata hai, isliye saal ka kul bank me aane me aur samay lagega.
+- Agar 6 mahine me median views/sends na badhein to niche/hook badlo,
+  page band mat karo — pehle format badalna hai, haar nahi.
+
+## GitHub repository seekh (chhatha round, 24 Dec 2026)
+Poori jaanch: ~/workspace/proactivity/github-skills-seekh-24dec2026.md
+(chhatha round). Kuch install nahi kiya; lagana ho to pehle poora
+code/license padho, ANKIT ko batao. Taare/license Dec 2026 ke hain.
+- **Jakeschincariol/instagram-agent-skill** (MIT, ~13,438 taare snapshot):
+  13 skill — reel hook formula + hook scoring, script, caption, story.
+  Sabse kaam ki baat: ye post nahi karta, likhta hai; publish insaan
+  ki haan ke baad — hamare "ANKIT check bina publish nahi" niyam jaisa.
+  Seekh jo apni skill me lagegi: har hook ko publish se pehle score
+  karo (pehla frame, sends ki wajah, ek baat) — kam score wala hook
+  dobara likho. Skill poori padhe bina lagana nahi.
+- **sergebulaev/instagram-skills** (MIT): caption writer (hook pehle
+  125 akshar), carousel planner, hashtag strategist 3-5 (cap-5 niyam
+  se milta hai), weekly plan. Khatra: publish Publora bahari service
+  se — sirf tareeka seekho, account/paisa nahi.
+- **Ootto-AI/claude-content-skills** (MIT, ~740 taare): 30 skill,
+  hook/script/calendar/comment-se-lead. Khatra: "viral reel scrape
+  karke usi jaisa banao" nakal hai — originality maregi. Sirf dhancha
+  lo, kahani apni. Peeche paid service ka funnel bhi hai.
+- **openai/whisper** (MIT code+model): awaaz se burned-in caption
+  muft, apne computer par, bina API key. Khatra: bada model CPU par
+  dheere; caption me galat shabd ghus sakta hai — publish se pehle
+  padhna pakka. Reel banne par lagega.
+- **gitroomhq/postiz-app** (AGPL-3.0, ~44,370 taare): sabse bada
+  open-source scheduler, Instagram+Shorts samet 30+ network.
+  Khatra: self-host bhaari (apna server + Meta app approval, hafte
+  lag sakte hain), cloud $29/mahina — abhi nahi, kamai ke baad
+  ANKIT ki haan se. Shuruaat me Instagram ka apna schedule kaafi.
+- **jasonc00person/fewchat** (MIT, ~393 taare): comment keyword →
+  DM link, official API se. Digital product funnel ke liye.
+  Khatra: asal istemal $5/mahina Cloudflare + Meta approval — baad me.
+- **instaloader/instaloader** (MIT, ~14,185 taare): public page ke
+  hook/caption pattern padhne ka research tool. Khatra: unofficial,
+  zyada chalaya to account par khatra; dusre ka content repost kabhi
+  nahi, sirf seekhna.
+- Persona consistency idea: SamurAIGPT/AI-Influencer-Generator aur
+  metrosir/consistent-ai-character-prompts — seedha lagao mat
+  (model license alag, "$10K/month" daava bina saboot, ek ka license
+  saaf nahi + paid service peeche). Seekh sirf itni: character
+  trigger/reference + scene prompt alag rakho, persona bible se milao.
+- **Mana list pakki:** alsk1992/instagram-ai-agent (anti-detection
+  autopilot — account band ka khatra), formulacactus83/
+  AI-Influencer-Automation (face-swap + auto-post + Fanvue),
+  zirelia (bina check autonomous posting + paisa), willzeng274/
+  aifluence (paid model). Caption generator jo 30 hashtag de wo
+  cap-5 ke khilaf purana tareeka hai — hamari skill aage hai.
+- Lagane ka kram: pehle hook-scoring/caption dhancha apni skill me
+  (muft, abhi), Whisper reel banne par, Postiz/FewChat kamai shuru
+  hone ke baad ANKIT ki haan se.
+
 ## Disclosure (pakka)
 - Har realistic AI post/reel/story par AI label + account-level AI label.
 - Sponsor/free product/commission ho to Paid Partnership tag + saaf
