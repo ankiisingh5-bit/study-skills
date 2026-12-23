@@ -117,3 +117,24 @@ pehle code padho, ANKIT ki haan lo, API key/account kabhi mat do.
   dhancha samajhna.
 - Mana: voice cloning repository, AI se wajah likhwane wale tool,
   auto-task bot, gated model token, asal task data kisi tool me.
+
+## Interview taiyaari repository (24 Dec 2026)
+- **webrtc/samples** (BSD-3, ~14,643 taare, Jul 2026 push) —
+  webrtc.github.io/samples par bina install/account camera-mic-
+  volume-device test. Interview se pehle yahi jaanch karo.
+- **muaz-khan/RecordRTC** (MIT, ~6,912 taare, May 2024 push) —
+  browser recording ka dhancha; mock recording dekhne ke kaam ka,
+  code padh kar hi lena. **muaz-khan/DetectRTC** (MIT, ~672 taare,
+  Feb 2023) purana, sirf idea. **addpipe/webcam-tester** (AGPL,
+  6 taare) chhota — lagana nahi.
+- **learnercraft/ispeakerreact** (Apache-2.0, 66 taare, Jun 2026)
+  — web par English speaking practice, record karke sunna.
+  Uchchaaran-score wale bhaari tool (OpenPronounce AGPL,
+  engclaw GPL, GB bhar model) lagane nahi — accent par number
+  nahi, saaf samajh par milte hain.
+- Mock interview repository zyadaatar tech/coding ke liye ya API
+  key maangti hain (IliaLarchenko/Interviewer Apache 127 taare —
+  OpenAI/HF key) — mana. Live-answer copilot tool pakki mana
+  list me hai, practice ke naam par bhi nahi.
+- Asal mock: practice pack ke sawal, bol kar record, recording
+  dekh kar chehra/roshni/awaaz jaancho. Yahi sabse sahi taiyaari.
