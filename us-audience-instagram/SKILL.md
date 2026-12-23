@@ -1,6 +1,6 @@
 ---
 name: us-audience-instagram
-description: 'US audience ke liye Instagram page chalana — reel hook, caption, hashtag, posting samay, Trial Reels, brand deal/UGC. Use when Feb 2027 page ki Reel, caption, cover, bio ya brand pitch banana ho. Do not use exam PDF/mock ke liye, aur finance/health/legal gyaan persona se kabhi nahi.'
+description: 'US audience ke liye Instagram page banana aur chalana — niche, persona, reel system, hook, caption, hashtag, posting samay, Trial Reels, brand deal/UGC, digital product aur kamai ki seedhi. Use when Feb 2027 page ki Reel, caption, cover, bio, brand pitch ya product banana ho. Do not use exam PDF/mock ke liye, aur finance/health/legal gyaan persona se kabhi nahi.'
 ---
 
 # US Audience Instagram Skill
@@ -20,6 +20,36 @@ Bina ANKIT check publish kabhi nahi. Free tools only.
   nahi hota. Apni persona, apni kahani, har baar.
 - AI label bina realistic AI content recommendation se bahar (2 Dec 2026).
   Label par penalty nahi — hamesha lagao, account label bhi.
+
+## Niche aur persona (page ki neev)
+- Niche test teen sawal: audience paisa kharch karti hai? brand is
+  audience ko kharidna chahta hai? 500 reel bina bore hue banegi?
+  Teeno haan tabhi niche. Ek page ek niche.
+- Comedy/meme/quote bheed laate hain, paisa sabse kam dete hain.
+  Hamara fit: comedy-lifestyle persona kharidne wale kone se bandhi —
+  beauty/home/fashion/shopping ki pehchan comedy. Hasi sends laaye,
+  lifestyle kone brand/affiliate khole.
+- Ek pakki persona: ek chehra, ek awaaz, ek naam/kahani, 3-4 pakki
+  aadat/line. Personality > glamour — sundarta scroll rukwati hai,
+  character follow karwata hai. Persona bible ek page ki rakho aur
+  har script usse milao.
+- Series ki duniya banao (ghar, dost, kaam, episode, cliffhanger).
+  Disclosed AI, honestly India-based, brand-safe, no nudity, kisi
+  asli insaan ka chehra/awaaz copy kabhi nahi, nakli testimonial nahi.
+
+## Reel system (roz ka engine)
+- Pillar 3-4 pakke: pehchan comedy (sends), lifestyle pal (brand),
+  series episode (follow), carousel checklist (saves). Pillar se
+  bahar ka idea mana karo.
+- Batching: ek baithak script/hook, dusri banana/edit, teesri
+  caption/schedule. Idea bank hamesha bhara. Roz "aaj kya daalu"
+  page maarta hai.
+- Hook bank: jeete hue hook dhanche note karo, nayi kahani purane
+  dhanche par. Format wahi, baat nayi — template nakal kabhi nahi.
+- Har hafte 4 number: non-follower reach, sends/1,000 views, saves/
+  reach, profile-follow conversion. Mahine me ek review, sabse
+  acchi/buri reel ka kaaran likho. 50 reel se pehle format judge nahi.
+- Wahi reel YouTube Shorts par bhi, watermark wala version kahin nahi.
 
 ## Reel hook (pehle 3 second)
 - Reel ka title nahi hota: pehla frame + screen par hook text + caption
@@ -68,6 +98,38 @@ Bina ANKIT check publish kabhi nahi. Free tools only.
   Pitch 150 shabd se kam, fit brand, ek follow-up. Nakli sponsor jaanch.
 - $200-300/month = ek nano deal + ek UGC, ya 2-3 chhote deal. Zameen par
   hai, pakka nahi.
+- Kamai ki seedhi: 0-1K paisa shunya normal; 1-10K nano pehle deal
+  (US median Reel $250, Aspire 2026; ~80% deal $300 se neeche,
+  Collabstr 2026); 10-100K micro deal niyamit, ₹1 lakh/mahina ki pehli
+  jhalak yahi (2-4 deal + affiliate + product jod kar); 100K+ retainer/
+  rate card. Faceless/AI page ko chehre wale se 30-50% kam mil sakta
+  hai andaaza — personality ye katauti kam karti hai.
+- Payment 30-60 din me aata hai; kamai aur bank alag baat. Advance ke
+  naam par paisa maangne wala hamesha dhokha.
+
+## Digital product (apni dukaan)
+- Brand deal kiraye ki dukaan, product apni. Template/planner/guide/
+  preset/prompt pack/mini-course; persona expert nahi isliye gyaan
+  nahi, persona ki duniya se judi cheez becho (routine template,
+  style guide, wallpaper/preset, baad me paid community).
+- Maths: ₹1 lakh/mahina = ₹499 ke 200 sale ya $27 ke ~42 sale.
+  Pehla product chhota: ek samasya, ek file, kam daam. Audience jo
+  maange wahi banao; comment/DM sawal hi product ka naksha hain.
+- Funnel: Reel ek baat → comment keyword → DM me free lead magnet →
+  email lo → email par product. Email list apni sampatti hai,
+  algorithm badle to bhi rehti hai. List pehle din se, product baad me.
+- Vaada wahi jo poora ho; nakli result/testimonial kabhi nahi.
+  Refund/support tareeka pehle din se saaf.
+
+## Samay ka sach
+- Mahina 1-3 format seekhna, paisa shunya ke aas-paas; mahina 3-8
+  pehla chhota paisa; mahina 6-18 micro manjil par ₹1 lakh ki jhalak
+  mumkin; saal 1-3 lakhon niyamit. Comedy ko paisa pakadne me
+  12-36 mahine lag sakte hain andaaza. Ye vaada nahi, andaaza hai.
+- 46% full-time creator $1,000/saal se kam kamate hain (Linktree
+  survey) — system wala jeetta hai. Viral bonus hai, yojana nahi.
+- Lakshya zameeni: pehle saal $200-300/mahina, phir seedhi upar.
+  Exam/job pehle, page uske saath.
 
 ## Disclosure (pakka)
 - Har realistic AI post/reel/story par AI label + account-level AI label.
@@ -82,3 +144,5 @@ Bina ANKIT check publish kabhi nahi. Free tools only.
 4. US shaam schedule, AI label laga, sponsor ho to Ad saaf hai?
 5. Apni kahani hai ya nakal? Nakal ho to dobara banao.
 6. ANKIT ne check kiya? Bina check publish nahi.
+7. Reel pillar me fit hai aur persona bible se milti hai?
+8. Product/lead magnet ki baat ho to vaada sach hai, email rasta saaf hai?
