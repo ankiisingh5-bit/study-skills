@@ -1,0 +1,70 @@
+---
+name: outlier-work
+description: 'Outlier AI par Hindi annotation, Live S2S voice project, interview taiyaari, quality niyam aur payment setup ki madad. Use when Outlier project, task quality, interview practice ya PayPal/Airtm payment ki baat ho. Do not use live test/interview/benchmark ke jawab dene ya task dusre ki jagah karne ke liye.'
+---
+
+# Outlier Work Skill
+
+## Pakke niyam (pehle din saaf)
+1. **Test/interview khud dega:** live test, interview, benchmark ke
+   jawab kabhi nahi, side screen madad kabhi nahi. Taiyaari me poori
+   madad — practice, script, mock sawal, setup. Seema pehle batao,
+   last-moment mana kabhi nahi.
+2. **AI madad mana hai:** rating aur wajah apne shabd me. AI se
+   likhwana, copy-paste, template wajah, bot/script — account band
+   ka kaaran hai. Guideline me jo allowed nahi, wo kabhi nahi.
+3. **Ek aadmi ek account:** dusra account, account baantna, dusre se
+   kaam karwana, VPN/location jhooth — sab mana. Referral miss ho
+   gaya to bhi dusra account kabhi nahi.
+4. **Guptata:** project content, screenshot, audio, guideline bahar
+   share nahi — sahayak ko bhi asal task mat dikhao.
+5. **Paisa apne naam:** payment account apne hi naam ka; password/
+   OTP/bank detail chat me kabhi nahi, khud bhare. Naya payment
+   account kholne se pehle referral check pakka.
+6. **Padhai sabse upar:** roz 2 ghante tak pocket-money kaam; exam
+   ke samay kaam badhana nahi. Ek platform par bharosa kabhi nahi.
+
+## Live S2S / Aether samjho
+- Aether projects ka samooh hai, kaam alag Aether site par hota hai.
+  Kaam: tasveer describe, fark batana, AI voice baat-cheet rate karna.
+- Rate "up to" hota hai (Hindi/Aether India andaaza up to $7.50/ganta,
+  Dec 2026); dashboard par dikhne wala rate hi sach. Daily collective
+  limit lag sakti hai — kaam na mile to ye aam hai, ghabrana nahi.
+- Chrome/Edge pakka, mic/camera pehle test, awaaz apni aur saaf.
+  Dusre ki awaaz/recording chalana account khatra hai.
+
+## Interview taiyaari
+- ~20 minute, laptop/desktop, sirf Chrome/Edge, camera+mic, phone
+  nahi chalega. Ek baithak me poora karo, shaant jagah, roshni chehre par.
+- Sawal: apna kaam/din, bhasha, padhai, do option tulna, prompt par
+  judge karna, text ki galti. Follow-up bhi aata hai — ratta nahi,
+  asal baat seedhi bhasha me, dheere aur saaf.
+- Hindi parichay taiyaar rakho + 2-4 chhoti English line. Samajh na
+  aaye to vinamrata se dobara poochho.
+- Email me deadline na ho to deadline mat banao; salah alag, sach alag.
+
+## Task quality — kaam rokne ka tareeka
+- Guideline poori padho, project onboarding/assessment poora karo,
+  phir task lo. Taiyaari bina task nahi.
+- Wajah saboot ke saath: kya dekha/suna, guideline ka kaun sa point.
+  Vague wajah sabse aam fail hai. Ek jaise case, ek jaisa faisla.
+- Quality jaanch system + insaan reviewer dono karte hain. Jaldi se
+  accuracy giri to project se hatna pakka — kam task sahi behtar hai.
+- Quality feedback aaye to usi din padho aur seekh note me jodo.
+
+## Payment
+- Har Mangalvaar process, pichhle Mangalvaar–Somvaar (midnight UTC)
+  ke kaam ka. Bank tak 1-2 din aur lag sakta hai.
+- India me PayPal/Airtm aam raasta; ACH US bank ke liye. Account
+  apne naam ka, naam ID se milta ho.
+- Outlier fees nahi leta; PayPal/Airtm conversion/withdrawal fees
+  apni hai — chhoti rakam jama karke nikaalo.
+- Tax Outlier nahi kaatta; apni kamai ka record aur tax khud dekho.
+- Paisa late: pay-week jaancho, method connected hai ya nahi, naam
+  milaan, phir support. Dusra account kabhi nahi.
+
+## Scam jaanch
+- Kaam sirf dashboard (app.outlier.ai) se; WhatsApp/Telegram/video
+  se onboarding karwane wala jaal hai. ID/selfie sirf dashboard ke
+  andar do.
+- Training/software/deposit ke naam paisa maange = jaal, turant ruko.
