@@ -71,12 +71,35 @@ kadam hai, paisa baad ka.
 
 ## Listing likhna
 1. Title: natija + kiske liye. Pehle 40 akshar me asal keyword.
-2. Pehli line: kharidne wala khud ko pehchane. Bada daava nahi,
-   jaanch sakne wali baat (ginti, format, samay).
-3. Andar kya hai poori list, example output ka namuna, install
-   ke 3 kadam, kiske liye nahi hai — ye bhi saaf.
-4. Update kitne samay tak, refund/licence ki shart saaf.
-5. Jhoothi review, jhootha aankda, "guarantee" shabd kabhi nahi.
+   Kharidne wala jo search karega wahi shabd: kaam ka verb +
+   cheez ka naam. "Pro/Ultimate/Powerful" khaali title nahi chalta.
+2. Pehli line sabse keemti: task + file type + platform keyword
+   pehle vaakya me. Bada daava nahi, jaanch sakne wali baat
+   (ginti, format, samay).
+3. Andar kya hai poori list ginti ke saath, asal example output
+   ka namuna (before/after sabse majboot), install ke 3 kadam,
+   kiske liye nahi hai — ye bhi saaf.
+4. Tags muft search jagah hain: category, platform, file type,
+   doosre naam (synonym) sab bharo.
+5. Demo 30-60 second: input do, output banta dikhao.
+6. Update kitne samay tak, refund/licence ki shart saaf.
+   Version number aur naya feature dikhao — update bikri lata hai.
+7. Jhoothi review, jhootha aankda, "guarantee" shabd kabhi nahi.
+   Top listing par bhi review ginti chhoti hoti hai; pehle 1-2
+   asal review hi bharosa banate hain.
+
+## Doosron ko dekh kar seekha (Dec 2026)
+- Agensi trending keemat zyadaatar $5-10 ($9.99 sabse aam);
+  education/exam niche $3.99-13. Pehle ek skill $9.99 par rakh
+  kar review lo, $19-29 bundle baad me — bundle upar ki keemat hai.
+- $1-2 keemat gambhir nahi lagti, $8-12 behtar chalti hai;
+  $30 se upar wajah chahiye (gehri maharat, update, dastavej).
+- Free lite version funnel hai: muft namuna -> paid poora pack.
+  Hamara free GitHub namuna wahi kaam karega.
+- Hamara farak title ki pehli line me: Hindi+English dono,
+  Indian exam pattern, PDF+mock+video teeno ek saath.
+- Median skill $50/mahina se kam kamati hai; pehli listing
+  seekh hai, aamdani ka vaada kabhi nahi.
 
 ## Account aur paisa
 - Naya account se pehle referral check, ANKIT se poochho kiska
@@ -120,4 +143,11 @@ kadam hai, paisa baad ka.
   push purana): sirf dekhna, yahan se utha kar bechna mana.
 - skillland-io/skill-validator (MIT, naya): bhejne se pehle lint,
   code padh kar version pin karke hi.
+- aaron-he-zhu/aaron-marketing-skills (Apache-2.0): har
+  marketplace/directory me list hone ka playbook; submission
+  copy taiyaar rakho, auto-publish kabhi nahi.
+- gmvdotdev/skills (MIT, naya): sample asset + evaluation
+  contract ke saath skill ka dhancha seekho.
 - Bina license wali skill kabhi copy nahi, chahe taare kitne bhi hon.
+  Kisi ki listing ke shabd copy karna bhi mana — pattern seekho,
+  apna likho.
