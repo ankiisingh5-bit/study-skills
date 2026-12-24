@@ -4,7 +4,7 @@ Kaam ke pakke tareeke (skills), taaki har baar wahi sahi kaam ho aur
 purani galti dobara na ho. Sab free tools se banta hai, content apne
 shabdon me likha jata hai, private jaankari inme nahi hai.
 
-Kul 29 skills (24 Dec 2026).
+Kul 30 skills (24 Dec 2026).
 
 - **exam-pdf** — Hindi + English study PDF (GA/Current/Computer),
   sahi Devanagari ke saath, har page render jaanch
@@ -109,6 +109,11 @@ Kul 29 skills (24 Dec 2026).
   AI setup, lead + follow-up (Sheet/Activepieces/n8n),
   appointment/reminder, ek inbox (Chatwoot), mahina
   report; bulk spam/unofficial WhatsApp library mana
+
+- **client-sales** — graahak laana aur bechna: ek vaakya offer,
+  20 research wale prospect, chhota sandesh, discovery score,
+  ek-page proposal, scope ghatao daam nahi, pipeline Sheet,
+  hafta naap; bulk spam/kharidi list/guarantee kabhi nahi
 
 Niyam: jo naya seekho, usi din sambandhit skill aur note me jodo.
 Kaam shuru karne se pehle sambandhit skill padho.
