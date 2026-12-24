@@ -21,8 +21,10 @@ Kul 34 skills (24 Dec 2026).
 - **trading-pro** — pro trader chart padhna: regime, indicator
   filter, chart pattern, price action, confluence score, risk;
   paper pehle, guarantee kabhi nahi
-- **ai-team-workflow** — aath free AI assistant, do round
-  best-se-best, final jaanch apni, seekh note me pakki
+- **ai-team-workflow** — 10 assistant, 2 round gate:
+  kaam se pehle ledger, Round 1 sabka best, Round 2 sabka
+  isse-bhi-best cross-check, boss final jaanch; ek bhi
+  baaki ho to INCOMPLETE, final kabhi nahi
 - **us-audience-youtube** — US audience ke liye video: packaging
   pehle, hook/loop kahani, seedhi English + caption, brand deal
   rate/pitch, AI + sponsor disclosure pakka
