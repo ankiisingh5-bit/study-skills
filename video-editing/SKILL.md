@@ -186,6 +186,133 @@ description: 'Video edit karna — study video, kahani video, reel/short (hook, 
 - Naya tool tabhi jab kaam atke; tool badalna seekhna nahi hai.
   Koi bhi install ANKIT ki haan aur license jaanch ke baad.
 
+## Gehri editing — J/L cut, match cut, B-roll
+- **J-cut:** agle shot ki awaaz tasveer se 4-10 frame (30fps par
+  ~130-330ms) pehle shuru — kaan pehle kheenchta hai, cut mehsoos
+  nahi hota. **L-cut:** pichhle shot ki awaaz nayi tasveer par
+  thodi der chalti rahe — bolte hue woh cheez dikhao jiski baat
+  ho rahi hai. Dono jump cut chhupane ka sabse sasta tareeka hai,
+  transition se behtar.
+- Har saans mat kaato: vakya ke beech 3-8 frame saans rakho,
+  warna boli machine-gun jaisi lagegi. Reveal se pehle 0.5-1
+  second ka thahraav jaan-bujh kar rakho — wahi asar hai.
+- **Cut on motion:** haath uthte, sir ghumte, camera badhte hue
+  kaato — harkat seam chhupa deti hai. **Match cut:** ek jaise
+  aakaar/harkat wale do shot jodo (darwaza khulna → doosra
+  darwaza), series ki pehchan banti hai.
+- **B-roll ka kaam:** boli ka saboot dikhana, khaali jagah bharna
+  nahi. Pehle A-roll (boli) pakki, phir jahan baat cheez ki ho
+  wahan B-roll, awaaz L-cut se chalti rahe. Bina matlab ka stock
+  B-roll retention maarta hai.
+- Chaar charan hamesha: assembly (sab sahi kram me, lamba chalega)
+  → rough cut (baat ki cheez hi bache, aadha hona aam hai) →
+  fine cut (har cut frame par, saans/lay) → polish (awaaz, rang,
+  text). Polish pehle karna samay barbaad hai. Aakhir me ek
+  version ~20% chhota bana kar dono dekho; chhota aksar jeet ta hai.
+
+## Sound design — teen parat
+- Teen parat rakho: boli (A1), asar/SFX (A2), mahaul/room tone
+  (A3), music (A4). AI video me halka mahaul (hawa, kamre ki
+  awaaz) asal lagne me naye render se zyada kaam karta hai.
+- SFX kam aur sahi jagah: zoom/punch par halka whoosh, natije par
+  ek hit. Har cut par whoosh = sasta lagta hai. SFX sirf license
+  wala, volume boli se bahut neeche.
+- Boli ki safai kram: shor kam → EQ (neeche ki garaj kaato,
+  ~80-100Hz high-pass) → halka compressor (tez-dheema barabar) →
+  de-ess ("s" ki teekhi awaaz) → loudnorm. Kram ulta to shor
+  compressor se aur tez ho jayega.
+- **Ducking asal me:** ffmpeg sidechaincompress — music pehla
+  input, boli sidechain; boli aate hi music apne aap dabe,
+  release ~300-400ms taaki pump na kare, amix me normalize=0
+  warna loudness bigdega.
+- **Two-pass loudnorm pakka tareeka:** pehle pass me naapo
+  (print_format=json), measured_I/TP/LRA/thresh/offset doosre
+  pass me linear=true ke saath do. Ek-pass dynamic boli ko pump
+  karta hai aur series me har video alag level par utarta hai.
+  Loudnorm andar 192kHz resample karta hai — aakhir me -ar 48000
+  pakka karo. Target se ±0.5 LU ke andar aaya to pass.
+
+## Caption ki gehrai — padhne ki raftaar
+- Padhne ki seema: ~20 akshar/second (Netflix adult English
+  naap), ek line ~42 akshar se zyada nahi. Caption kam se kam
+  ~0.3 second/shabd rahe; aadha second dikha caption padha hi
+  nahi gaya.
+- Caption card arth badalne par badlo, har shabd par nahi —
+  karaoke (shabd-shabd rang) sirf hook/natije par, poori reel
+  me thaka deta hai. ASS subtitle se karaoke/position pakka
+  hota hai; SRT me style nahi bachta.
+- Word-level timestamp chahiye to whisper ke saath stable-ts
+  jaisa alignment; par Hindi me galti jaanchna pakka, naam/
+  number khud sudhaaro. Burned-in ke saath platform par subtitle
+  file bhi do (khoj/accessibility dono kaam aata hai).
+
+## Rang ki gehrai — scope padho, aankh nahi
+- **Waveform:** chamak ka naksha; kaala 0% aur safed 100% ke paas
+  aaye par rail se chipke nahi (chipka = detail khatm, wapas
+  nahi aayegi). Lit chehra aam taur par ~45-70% par.
+- **RGB parade:** safed/bhoori cheez par teeno channel barabar;
+  ek uncha = rang ka jhukaav, unchaai batati hai kahan (neeche
+  neela = shadow neeli).
+- **Vectorscope:** disha = rang, kendra se doori = gehraapan.
+  Har rangat ki twacha ek hi skin-tone line par padti hai —
+  chehra mask karke wahi jaancho, poore frame se nahi.
+- Kram: waveform se exposure → parade se jhukaav → vectorscope
+  se twacha/saturation → phir tasveer dekh kar bhaav. Shot
+  match karna ho to hero shot chuno, baaki usse milao; khidki
+  jaisi badalti cheez ko anchor mat banao, deewaar jaisi sthir
+  cheez rakho. Look aakhir me, iraade se ~20% pehle ruk jao.
+
+## ffmpeg ke jaal (galti jo chup-chaap bigaadti hai)
+- **zoompan ka default fps 25 hai** — 30fps video par bina
+  fps=30 diye video dheema aur awaaz se alag ho jayega, metadata
+  sahi dikhega phir bhi. Hamesha zoompan=...:fps=30.
+- Speed badlaav (setpts/atempo) aur zoompan ek hi chain me kabhi
+  nahi — zoompan timestamp dobara bana kar speed undo kar deta
+  hai. Do charan: pehle trim+speed+loudnorm ki saaf file, phir
+  zoom/punch.
+- Speed filter ho to -t input se pehle (input option) rakho;
+  output par rakha to cut ke aage ka hissa ghus aayega.
+- crop ke w/h me t nahi chalta (sirf x/y me) — zoom animation
+  crop se nahi hoga, zoompan hi raasta hai, pehle oversample
+  (2x scale) warna zoom kaanpta/shimmer karta hai.
+- xfade ko har input par format=yuv420p,settb=AVTB,fps=30 chahiye,
+  awaaz par utni hi lambi acrossfade; bina awaaz wale hisse ko
+  anullsrc lane do warna jod tootega.
+- Concat bina re-encode tabhi jab resolution/fps/codec/pixel
+  format sab ek jaise hon; mile-jule source jodne se awaaz
+  drift karegi. Pehle sabko ek naap par lao.
+- Khaali jagah dhoondhna: silencedetect=noise=-50dB:d=0.5 se
+  list banao, phir select/aselect ek hi expression se kaato
+  (video-awaaz saath rahe), har kinare ~0.15s pad rakho.
+  silenceremove sirf awaaz par hai, video se taal bigaad dega.
+- Build jaancho pehle: ffmpeg -filters me drawtext/subtitles/
+  loudnorm/sidechaincompress hai ya nahi — libass/libfreetype
+  bina caption wala kaam atkega.
+
+## Batch/system — series ek jaisi lage
+- Ek series ka template pakka: hook text ki jagah/font, caption
+  style, rang, awaaz level, cover naap — har video naye faisle
+  nahi. Template hi pehchan hai aur samay bhi bachata hai.
+- File naam aur folder ka kram: tareekh_series_number, raw/
+  beech-ki-file/final alag. Asal file ko kabhi haath nahi,
+  kaam copy par.
+- Bhaari file par proxy (chhoti copy) se edit, export asal se —
+  purane MacBook par yahi chalega. Constant frame rate pakka;
+  24/30 milaane se series me jhatka mehsoos hota hai.
+- Vertical reframe: 16:9 se 9:16 kaat-te waqt chehra/subject
+  track karo, beech ka andha crop chehra kaat dega. Pehle se
+  9:16 soch kar banao to ye jhanjhat hi nahi.
+
+## Retention padhna — agla video behtar
+- Graph me tez girawat wali jagah = wahan baat kamzor thi:
+  hook ke 3 second me girawat to hook badlo, beech me to woh
+  hissa chhota/B-roll, aakhir tak ruke to wahi format dohrao.
+- Ek baar me ek cheez badlo (hook ya lambai ya caption), warna
+  pata nahi chalega kis se farak pada. 2-3 hook variant jaanchna
+  sabse sasta test hai; jhootha vaada kabhi nahi.
+- Number andaaza hai, guarantee nahi — format ka faisla 50
+  reel se pehle mat karo (Insta seekh se pakka).
+
 ## Mana list
 - ANKIT ka chehra, kisi asli insaan ka chehra/awaaz bina ijazat,
   girlfriend/teacher ka chehra-awaaz kisi haal me nahi.
@@ -232,5 +359,31 @@ Dec 2026 jaanch, kuch install nahi kiya:
   hai to aaj free padega, par team badi ho to paisa lagega;
   bina license padhe is par poora system mat banao. Iske
   template/skill repo me license file nahi milti — copy mana.
+- WyattBlue/auto-editor (~6.6K taare, Unlicense/public domain,
+  Dec 2026 taaza): awaaz ki tezai/harkat dekh kar khaali jagah
+  apne aap kaat-ta hai, --margin se kinare saans rakho. Timeline
+  Premiere/Resolve/Shotcut/Kdenlive ko bhi de sakta hai. Seema:
+  sirf awaaz/harkat ka naap hai, arth nahi samajhta — pehla
+  pass hai, aakhri faisla apna. GUI/online app ke asset alag
+  proprietary hain, repo wala hissa hi public domain hai.
+- Breakthrough/PySceneDetect (~5.9K taare, BSD-3-Clause,
+  v0.7.4 Dec 2026): shot/cut ki jagah apne aap dhoondh kar
+  scene list/frame deta hai. ContentDetector tez cut par,
+  AdaptiveDetector hilte camera par, ThresholdDetector fade
+  par. OpenCV bhaari hai; kaam pade tab install socho.
+- mifi/lossless-cut (~47.5K taare, GPL-2.0, Dec 2026 taaza):
+  bina re-encode kaatna/jodna, quality waisi ki waisi, tez.
+  Seema: cut keyframe par atakta hai, frame-pakka cut nahi;
+  store wala version paisa leta hai, GitHub wala free hai.
+  GPL hai — badla hua baantna ho to shart padho, chalana free.
+- slhck/ffmpeg-normalize (~1.6K taare, MIT LICENSE.md, taaza):
+  two-pass loudnorm batch me, series ke saare video ek level
+  par. GitHub license "Other" dikhata hai par file MIT hai —
+  istemaal se pehle file khud padho.
+- jianfch/stable-ts (~2.3K taare, MIT): whisper ke word-level
+  timestamp pakke karta hai, karaoke caption ke kaam ka.
+  **Chetaavni: development anishchit kaal ke liye ruka hai** —
+  aaj chale to theek, is par poora system mat tikaao.
 - Bina license wali cheez kabhi copy nahi, chahe taare kitne
-  bhi hon. Koi account/API key is kaam ke liye nahi.
+  bhi hon. Koi account/API key is kaam ke liye nahi. Kuch
+  install nahi kiya; install ANKIT ki haan ke baad hi.
