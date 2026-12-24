@@ -4,7 +4,7 @@ Kaam ke pakke tareeke (skills), taaki har baar wahi sahi kaam ho aur
 purani galti dobara na ho. Sab free tools se banta hai, content apne
 shabdon me likha jata hai, private jaankari inme nahi hai.
 
-Kul 28 skills (24 Dec 2026).
+Kul 29 skills (24 Dec 2026).
 
 - **exam-pdf** — Hindi + English study PDF (GA/Current/Computer),
   sahi Devanagari ke saath, har page render jaanch
@@ -18,6 +18,9 @@ Kul 28 skills (24 Dec 2026).
   pehle, test khud, submit marzi se, kaam kaam-chalau kabhi nahi
 - **trading-report** — paper trading ki roz ki report, no forced
   trade, wajah samajh aane wali bhasha me, replay backtest
+- **trading-pro** — pro trader chart padhna: regime, indicator
+  filter, chart pattern, price action, confluence score, risk;
+  paper pehle, guarantee kabhi nahi
 - **ai-team-workflow** — aath free AI assistant, do round
   best-se-best, final jaanch apni, seekh note me pakki
 - **us-audience-youtube** — US audience ke liye video: packaging
