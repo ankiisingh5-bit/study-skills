@@ -4,7 +4,7 @@ Kaam ke pakke tareeke (skills), taaki har baar wahi sahi kaam ho aur
 purani galti dobara na ho. Sab free tools se banta hai, content apne
 shabdon me likha jata hai, private jaankari inme nahi hai.
 
-Kul 25 skills (24 Dec 2026).
+Kul 26 skills (24 Dec 2026).
 
 - **exam-pdf** — Hindi + English study PDF (GA/Current/Computer),
   sahi Devanagari ke saath, har page render jaanch
@@ -88,6 +88,12 @@ Kul 25 skills (24 Dec 2026).
   nipatna: ek signed-in session, dheere kaam, clearance
   cookie bacha kar, check aaye to shaanti se ek click, loop
   wajah jaanch; solver/stealth/proxy bypass mana
+
+- **self-update** — khud ko update karte rehna: nayi skill/
+  niyam badle to purani sambandhit skills, notes, index,
+  README count aur team instruction sab jagah ek saath
+  taaza karo, purani baat kahin na reh jaye; do kami par
+  niyam badlo, ANKIT correction turant, changelog + rollback
 
 Niyam: jo naya seekho, usi din sambandhit skill aur note me jodo.
 Kaam shuru karne se pehle sambandhit skill padho.
