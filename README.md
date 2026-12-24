@@ -4,7 +4,7 @@ Kaam ke pakke tareeke (skills), taaki har baar wahi sahi kaam ho aur
 purani galti dobara na ho. Sab free tools se banta hai, content apne
 shabdon me likha jata hai, private jaankari inme nahi hai.
 
-Kul 36 skills (24 Dec 2026).
+Kul 37 skills (24 Dec 2026).
 
 - **exam-pdf** — Hindi + English study PDF (GA/Current/Computer),
   sahi Devanagari ke saath, har page render jaanch
@@ -154,3 +154,7 @@ Kaam shuru karne se pehle sambandhit skill padho.
   Agent Skills format, official 19 skills, CLAUDE.md/skill/hook/
   subagent/MCP ka faisla, free plan par skill upload, repository
   licence/security jaanch, skill validator script
+- **operations-mastery** — ChatGPT ko sabse achhe se use karna:
+  Agent Skills format, plugin/skill/app-MCP/Project/memory ka
+  faisla, Custom GPT band ke baad ka raasta, free plan seema,
+  repository licence/security jaanch, skill validator script
