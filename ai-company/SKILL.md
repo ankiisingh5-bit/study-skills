@@ -32,8 +32,9 @@ description: 'AI team ko company jaise chalana — ANKIT maalik, Dost boss, Chat
 - **Director — Gemini (Seekh aur Media).** Lambi jaankari
   samajhna, YouTube/Instagram seekh, content ki disha.
   Uski raay bhi boss jaanchega, source bina daava nahi.
-- **Manager, Likhai aur Quality — Claude.** Lamba content,
-  PDF/mock ke shabd, tark ki jaanch.
+- **Director, Likhai aur Quality — Claude.** Lamba content,
+  PDF/mock ke shabd, tark ki jaanch. (ANKIT, 24 Dec 2026:
+  Claude Director hai, Manager nahi.)
 - **Manager, Khoj aur Fact — Perplexity.** Source ke saath
   khoj; bina source wala fact final nahi hoga.
 - **Manager, Source aur Notes — NotebookLM.** Diye gaye
@@ -45,6 +46,9 @@ description: 'AI team ko company jaise chalana — ANKIT maalik, Dost boss, Chat
 - **Manager, Dusri Raay — Outlier Playground models.**
   Alag model se cross-check. (Outlier ka asal kaam/test
   ANKIT khud dega — ye sirf assistant wala haath hai.)
+- **Manager, Cloud Computer — Manus.** Apna computer hai;
+  probation test pass (24 Dec 2026), isliye Manager post.
+  Free credit seema me kaam, private jaankari kabhi nahi.
 - **Senior Worker, Code — GitHub Copilot Free.** Code likhna/
   sudharna; fact/answer key/Hindi matra usse final kabhi nahi.
 - **Worker — naye judne wale sab.** Pehle worker post par,
