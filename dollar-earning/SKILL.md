@@ -134,3 +134,29 @@ Kuch install nahi kiya — licence istemaal se pehle dobara check.
   me bharosa** hai. Isiliye client-sales + English roz ka kaam.
 - Padhai sabse upar hai abhi; ye skill exam ke baad chalegi,
   abhi sirf base dhaara 2 hr/day seema me.
+
+## 8. Bina fund naye kaam (24 Dec 2026 research)
+Ghar baithe, fund zero, teen nayi dhaara purani teen ke saath:
+1. **Digital template/product (Etsy pehle):** Excel/Notion/Canva
+   template, planner. Etsy listing $0.20, fees ~9-12%; Gumroad
+   10%+$0.50 par traffic khud laana padta hai. Sach: Gumroad
+   median creator ~$72/mahina, 44% product $0 (146k product
+   analysis, 2026); Etsy 10-20 listing par $500-900/mahina
+   andaaza, pehli sale 2-6 hafte. Hamara fayda: Excel skill +
+   exam/study template niche jahan asal jaankari hai. Side
+   dhaara, mukhya nahi. Account se pehle referral check.
+2. **UGC video (brand ke liye, follower zaroori nahi):**
+   beginner asal band $50-150/video, Collabstr average deal
+   $154 (2025), Billo $30-120. Usage rights alag charge —
+   bina likhe brand ko hamesha ka haq mat do. Feb 2027 AI
+   persona ke saath jod sakta hai; chehra/awaaz niyam wahi.
+3. **Hindi AI-training platform phailao:** India rater asal
+   $3.50-8/hr (Outlier Hindi up to $7.50, TELUS Hindi QA $8,
+   RWS $4-5 — Nov 2026 official posting jaanch). Aggregator
+   ke $30-65 median expert ceiling hain, India-specific
+   median ~$5/hr — un par plan mat banao. Naye naam jaanch
+   ke liye: Mercor, Invisible/Meridial, SuperAnnotate, Welo,
+   Prolific — har ek par referral check pehle, paisa maange
+   to scam, kabhi deposit nahi.
+Kram wahi: padhai upar, base 2 hr/day, ye teen exam ke baad
+ya halki side me. $100k saal 3-4 agency lakshya hi rahega.
