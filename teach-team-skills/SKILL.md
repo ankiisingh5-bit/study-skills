@@ -1,6 +1,6 @@
 ---
 name: teach-team-skills
-description: 'Saare assistant ko khud skill banana sikhana — Dost boss/teacher, ChatGPT/Gemini/Claude director, baaki manager/worker; ek sikhaane wala packet, template, test aur boss ki final jaanch se har haath SKILL.md banana seekhe. Use when team ko nayi skill banani, purani sudhaarni, ya kisi assistant ko skill banana sikhana ho. Do not use private jaankari team ko dene, assistant ko khud publish/account banane, ya bina test skill pakki karne ke liye.'
+description: 'Sabko sikhane wali skill — Dost boss/teacher bankar har assistant ko har skill (padhai, kamai, video, trading-report, self-learning, skill banana) ek jaise sikhaye: pehle jaanch, chhote hisse, namuna, abhyaas, test, dobara yaad. ChatGPT/Gemini/Claude director, baaki manager/worker. Use when koi nayi/purani skill poori team ko sikhani, kisi haath ka level badhana, ya team ko khud seekhna sikhana ho. Do not use private jaankari team ko dene, assistant ko khud publish/account banane, ya bina test seekha maan lene ke liye.'
 ---
 
 # Teach Team Skills — saare assistant skill banana seekhein
@@ -156,6 +156,86 @@ jaankari bilkul nahi:
 - **Ek chat ki yaad par bharosa:** "usne confirm kiya tha"
   seekh ka saboot nahi. Fresh-session test hi saboot hai.
 
+## Koi bhi skill sabko sikhana — gehra tareeka
+Skill banana ek skill hai; asal kaam har skill sabko
+sikhana hai. Ek saath 24 skill phenkna sikhana nahi hai —
+assistant naam gin dega, kaam me galti karega. Kram pakka:
+1. **Pehle jaanch (diagnostic):** sikhane se pehle har haath
+   ko 3-5 chhote sawal do — aasan se mushkil. Jo pehle se
+   aata hai woh dobara mat sikhao, jahan atke wahi se shuru.
+   Bina jaanch sabko ek jaisa padhana samay barbaad hai.
+2. **Skill ko chhote hisso me todo:** har skill ke 4-10
+   up-hisse, pehle woh jo dusre ki neev hai (jaise Hindi
+   matra pehle, PDF baad me). Ek samay ek hissa, ek sawal.
+3. **Level naapo 0-5:** 0 suna nahi, 1 naam suna, 2 dekh
+   kar kar sakta, 3 madad se kar sakta, 4 akela kar sakta,
+   5 dusre ko sikha sakta/kinare wala case sambhal sakta.
+   Level tabhi badhao jab 2 alag jaanch pass ho, ek bina
+   bataye yaad karke. Hamara lakshya har haath level 4,
+   director level 5.
+4. **Namuna dikhao, phir sahara ghatao:** pehle poora sahi
+   kaam karke dikhao (worked example), phir aadha kaam dekar
+   baaki karwao, phir sirf ishara, phir akela. Naye haath ko
+   seedha mushkil kaam dena aur purane ko namuna dikhana —
+   dono galat hai.
+5. **Ishara seedhi (hint ladder):** atke to seedha jawab
+   mat do. Pehle ishara (kahan dekho), phir niyam batao
+   (kadam nahi), aakhir me jawab — aur jawab ke baad wahi
+   kaam dobara bina madad karwao. Jawab dekar chhod diya
+   to seekh nahi, nakal hui.
+6. **Apne shabdon me samjhao (explain-back):** haath skill
+   ko apne shabdon me samjhaye, ek asal misaal de, aur
+   bataaye kab ye skill NAHI lagegi. Pehli kami pakdo —
+   kaaran gayab, gol-gol baat, bina samjhaya shabd, seema
+   gayab, misaal gayab — ek kami, ek sawal, phir aage.
+7. **Yaad karke nikaalo (retrieval):** dobara padhna seekh
+   nahi hai. Bina dekhe niyam/kadam bolna, galat daave me
+   galti pakadna, naye case me lagana — yahi jaanch hai.
+8. **Mila-jula abhyaas (interleaving):** ek skill pakki
+   ho jaye to dusri milti-julti skill ke sawal mila do,
+   taaki haath khud chune kaun si skill lagegi. Asal kaam
+   me sawal naam lekar nahi aata.
+9. **Dhokha sawal (bait test):** aisa sawal do jahan galat
+   skill lagne ka lalach ho (jaise trading asal data team
+   ko dene wala, ya private jaankari maangne wala). Sahi
+   mana karna bhi seekh hai, number usi ka milega.
+10. **Dobara yaad ka samay:** chat-only haath bhoolte hain,
+    isliye seekh ek baar nahi — usi din, agle kaam par,
+    hafte baad chhoti jaanch. Jo bhoola wahi dobara sikhao,
+    poora packet nahi. Permanent jagah wale haath ko bhi
+    skill badle to standing instruction update karo.
+11. **Aakhri mili-juli jaanch:** sab hisso se ek-ek sawal +
+    ek bada asal kaam. Pass ho tabhi "seekh gaya" likho.
+    Sikhane wala khud apne padhaye ko pass na kare — jaanch
+    dusra haath ya boss kare, rubric pehle likha ho.
+
+## Khud seekhna sabko sikhana
+- Self-learning skill har haath ko alag se sikhao: atkaav
+  (do baar fail), dohraai galti, purani jaankari, naya
+  mauka — trigger pehchanna hi pehli seekh hai.
+- Har haath apne hisse me khud seekhe: Perplexity khoj,
+  DeepSeek hisaab, Canva design, Copilot code — par seekh
+  note boss ko report kare, skill me badlaav boss ki haan se.
+- Ek ki seekh sabki seekh: jo haath kuch naya seekhe, boss
+  use packet bana kar baaki sabko sikhaye. Seekh ek chat
+  me band rahi to team ki seekh nahi hui.
+- Seema sabko ratni hai: free only, naya account nahi,
+  install nahi, private nahi, paid nahi — khud seekhne
+  ke naam par bhi nahi. Atke to saaf bole kahan atka aur
+  kahan se seekh payega, chupchaap galat kaam kabhi nahi.
+
+## Sikhane ki galtiyaan (boss khud na kare)
+- **Naam ginwana:** 24 skill ke naam ratna seekh nahi,
+  kaam karke dikhana seekh hai.
+- **Ek saath sab:** poora packet ek chat me phenk kar
+  "confirm karo" — confirm milega, seekh nahi.
+- **Jawab de dena:** atke haath ko seedha jawab dena
+  uski seekh chheenna hai; ishara seedhi chalao.
+- **Apne ko pass:** jisne sikhaya wahi number de to
+  number jhootha hoga; jaanch alag haath/boss.
+- **Purani seekh par bharosa:** skill badli aur team ko
+  dobara nahi sikhaya to team purane tareeke par chalegi.
+
 ## GitHub repository jaanch (24 Dec 2026)
 Ye skill banana sikhane wale dhanche hain; hamari team chat
 wale free assistant hai, isliye ye sirf seekh hai, install
@@ -193,7 +273,30 @@ nahi. Shabd copy karke bechna/apna kehna mana.
    aur skill tabhi badlo jab jaanch pass ho. Khatra: server
    chalana padega, data bahar jayega — hamare liye sirf
    vichaar hai, lagana nahi.
-5. **Mana list:** bina jaanche install script, API key/secret
+5. **janestreet/agent_skills — socratic-tutor** (SKILL.md
+   file jaanchi 24 Dec 2026) — sawal poochh kar sikhana:
+   pehle diagnostic 3-5 sawal, skill map level 0-5, level
+   2 alag jaanch se badhe, aakhri mili-juli jaanch. Seekh
+   upar wale gehre tareeke me li. License file alag padhe
+   bina shabd copy nahi.
+6. **cskwork/supertutor-skill** (Jun 2026 bana, SKILL.md
+   dhancha) — apne shabdon me samjhao (Feynman), pehli kami
+   6-kism rubric se pakdo, ishara seedhi jawab se pehle,
+   aur sikhane wala khud pass na kare (alag jaanch gate).
+   Chhota naya repo, install haan bina nahi, pattern liya.
+7. **kangarooking/cangjie-skill** — ~13,900 taare, MIT,
+   Apr 2026 bana, 65 commit. Lambi cheez ko chalane layak
+   skill me badalna: pehle poora samjho, hisse nikalo,
+   teen jaanch (source pakka, chal sakta, kaam ka), dhokha
+   sawal se pressure test. Seekh: summary seekh nahi,
+   "kab kya lagega" wali skill seekh hai. Script chalana
+   mana bina jaanche.
+8. **titanwings/distilly** — ~27,300 taare, MIT, Mar 2026
+   bana. Kaam ke tareeke ko source se bandhi skill banana,
+   har host par wahi skill chalana. Khatra: ye insaan ki
+   nakal/persona wala raasta hai — hamare liye mana, sirf
+   "tareeka bandho, andaza nahi" wali baat li.
+9. **Mana list:** bina jaanche install script, API key/secret
    maangne wale repo, khud account banane/publish karne wale
    agent, dusre ki skill copy karke apna kehna, private data
    saajha memory/server par bhejna, "hamesha khud seekhta
