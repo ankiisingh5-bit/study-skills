@@ -4,7 +4,7 @@ Kaam ke pakke tareeke (skills), taaki har baar wahi sahi kaam ho aur
 purani galti dobara na ho. Sab free tools se banta hai, content apne
 shabdon me likha jata hai, private jaankari inme nahi hai.
 
-Kul 38 skills (24 Dec 2026).
+Kul 39 skills (25 Dec 2026).
 
 - **exam-pdf** — Hindi + English study PDF (GA/Current/Computer),
   sahi Devanagari ke saath, har page render jaanch
@@ -162,3 +162,9 @@ Kaam shuru karne se pehle sambandhit skill padho.
   Perplexity, DeepSeek, Canva, Manus, Outlier Playground) par
   pakad: takat, free seema, memory sachhai, brief packet, kaam
   baantna, trap, fresh-session test
+- **kamai-repositories** — kamai ke kaam ki GitHub repositories:
+  faceless YouTube (MoneyPrinterTurbo), KDP e-book
+  (Pandoc/Typst/Calibre), print-on-demand (Inkscape/rembg),
+  Notion template (SDK) + saathi tool, har ek ka licence,
+  khatra aur kram; repository kaam aasan karti hai, kamai nahi
+  deti
