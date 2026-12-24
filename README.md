@@ -4,7 +4,7 @@ Kaam ke pakke tareeke (skills), taaki har baar wahi sahi kaam ho aur
 purani galti dobara na ho. Sab free tools se banta hai, content apne
 shabdon me likha jata hai, private jaankari inme nahi hai.
 
-Kul 37 skills (24 Dec 2026).
+Kul 38 skills (24 Dec 2026).
 
 - **exam-pdf** — Hindi + English study PDF (GA/Current/Computer),
   sahi Devanagari ke saath, har page render jaanch
@@ -158,3 +158,7 @@ Kaam shuru karne se pehle sambandhit skill padho.
   Agent Skills format, plugin/skill/app-MCP/Project/memory ka
   faisla, Custom GPT band ke baad ka raasta, free plan seema,
   repository licence/security jaanch, skill validator script
+- **team-mastery** — baaki saat assistant (Gemini, NotebookLM,
+  Perplexity, DeepSeek, Canva, Manus, Outlier Playground) par
+  pakad: takat, free seema, memory sachhai, brief packet, kaam
+  baantna, trap, fresh-session test
