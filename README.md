@@ -4,7 +4,7 @@ Kaam ke pakke tareeke (skills), taaki har baar wahi sahi kaam ho aur
 purani galti dobara na ho. Sab free tools se banta hai, content apne
 shabdon me likha jata hai, private jaankari inme nahi hai.
 
-Kul 31 skills (24 Dec 2026).
+Kul 32 skills (24 Dec 2026).
 
 - **exam-pdf** — Hindi + English study PDF (GA/Current/Computer),
   sahi Devanagari ke saath, har page render jaanch
@@ -121,6 +121,13 @@ Kul 31 skills (24 Dec 2026).
   se chhantna, badlaav me purana superseded (mitana nahi),
   reflection seedhi ghatna→nishkarsh→niyam→skill, hafta/mahina
   yaad-jaanch; private/secret yaad me kabhi nahi
+
+- **trader-system** — trader ki 5 skills ek loop me: research
+  (subah event/level), focus (Nifty/BankNifty, ek setup),
+  data analysis (expectancy R, clean vs galti antar),
+  self-control (entry se pehle discipline gate BLOCK/PASS),
+  record keeping (roz journal, hafte review, sabse mehenga
+  trap); paper pehle, guarantee kabhi nahi
 
 Niyam: jo naya seekho, usi din sambandhit skill aur note me jodo.
 Kaam shuru karne se pehle sambandhit skill padho.
