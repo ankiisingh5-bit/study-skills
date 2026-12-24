@@ -4,7 +4,7 @@ Kaam ke pakke tareeke (skills), taaki har baar wahi sahi kaam ho aur
 purani galti dobara na ho. Sab free tools se banta hai, content apne
 shabdon me likha jata hai, private jaankari inme nahi hai.
 
-Kul 33 skills (24 Dec 2026).
+Kul 34 skills (24 Dec 2026).
 
 - **exam-pdf** — Hindi + English study PDF (GA/Current/Computer),
   sahi Devanagari ke saath, har page render jaanch
@@ -136,6 +136,12 @@ Kul 33 skills (24 Dec 2026).
   few-shot/chaining/self-consistency kab, jawab source se
   jaancho; paid prompt vault/private data/live test jawab
   kabhi nahi
+
+- **dollar-earning** — roz dollar kamai ka system: lakshya
+  hisaab ($100k/saal = $8,333/mahina), teen dhaara (annotation
+  base, US/EU service retainer, US content/brand), keemat
+  seedhi pilot→setup→retainer, team leverage, paisa/GST/tax/
+  FEMA niyam; guarantee/dusre ke naam par kamai kabhi nahi
 
 Niyam: jo naya seekho, usi din sambandhit skill aur note me jodo.
 Kaam shuru karne se pehle sambandhit skill padho.
