@@ -4,7 +4,7 @@ Kaam ke pakke tareeke (skills), taaki har baar wahi sahi kaam ho aur
 purani galti dobara na ho. Sab free tools se banta hai, content apne
 shabdon me likha jata hai, private jaankari inme nahi hai.
 
-Kul 26 skills (24 Dec 2026).
+Kul 28 skills (24 Dec 2026).
 
 - **exam-pdf** — Hindi + English study PDF (GA/Current/Computer),
   sahi Devanagari ke saath, har page render jaanch
@@ -94,6 +94,18 @@ Kul 26 skills (24 Dec 2026).
   README count aur team instruction sab jagah ek saath
   taaza karo, purani baat kahin na reh jaye; do kami par
   niyam badlo, ANKIT correction turant, changelog + rollback
+
+- **aeo-optimization** — AI jawab (ChatGPT/Perplexity/
+  Google AI) me business ka naam/citation: muft jaanch
+  10-20 sawal, jawab-pehle page + keemat/FAQ table, ek
+  pehchan + schema, AI crawler Allow, asal review,
+  mahina citation naap; guarantee/nakli review kabhi nahi
+
+- **ai-marketing-automation** — chhote business ka
+  automation system: WhatsApp Business + Meta Business
+  AI setup, lead + follow-up (Sheet/Activepieces/n8n),
+  appointment/reminder, ek inbox (Chatwoot), mahina
+  report; bulk spam/unofficial WhatsApp library mana
 
 Niyam: jo naya seekho, usi din sambandhit skill aur note me jodo.
 Kaam shuru karne se pehle sambandhit skill padho.
