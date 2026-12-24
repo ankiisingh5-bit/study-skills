@@ -4,7 +4,7 @@ Kaam ke pakke tareeke (skills), taaki har baar wahi sahi kaam ho aur
 purani galti dobara na ho. Sab free tools se banta hai, content apne
 shabdon me likha jata hai, private jaankari inme nahi hai.
 
-Kul 32 skills (24 Dec 2026).
+Kul 33 skills (24 Dec 2026).
 
 - **exam-pdf** — Hindi + English study PDF (GA/Current/Computer),
   sahi Devanagari ke saath, har page render jaanch
@@ -128,6 +128,14 @@ Kul 32 skills (24 Dec 2026).
   self-control (entry se pehle discipline gate BLOCK/PASS),
   record keeping (roz journal, hafte review, sabse mehenga
   trap); paper pehle, guarantee kabhi nahi
+
+- **prompt-engineering** — AI se pakka kaam karwana: 6-hissa
+  formula (role/context/task/seema/output dhancha/jaanch),
+  30 prompt dhanche 6 hisso me (communication/business/
+  marketing/project/research/career) apne context se bharo,
+  few-shot/chaining/self-consistency kab, jawab source se
+  jaancho; paid prompt vault/private data/live test jawab
+  kabhi nahi
 
 Niyam: jo naya seekho, usi din sambandhit skill aur note me jodo.
 Kaam shuru karne se pehle sambandhit skill padho.
