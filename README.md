@@ -1,36 +1,93 @@
-# Ankit — Study Skills
+# Ankit — Skills
 
-A collection of 24 skills (working methods) for study, teaching, video, and AI-assisted work. Each skill lives in its own folder and is defined in that folder's `SKILL.md` file, so an assistant can read any skill directly from the link below.
+Kaam ke pakke tareeke (skills), taaki har baar wahi sahi kaam ho aur
+purani galti dobara na ho. Sab free tools se banta hai, content apne
+shabdon me likha jata hai, private jaankari inme nahi hai.
 
-## Skills (24)
+Kul 25 skills (24 Dec 2026).
 
-- [ai-character](ai-character/SKILL.md)
-- [ai-company](ai-company/SKILL.md)
-- [ai-team-workflow](ai-team-workflow/SKILL.md)
-- [character-consistency](character-consistency/SKILL.md)
-- [english-teaching](english-teaching/SKILL.md)
-- [exam-mock](exam-mock/SKILL.md) — mock test in a single HTML file, with Final Submit and solutions
-- [exam-pdf](exam-pdf/SKILL.md) — Hindi + English study PDF with correct Devanagari
-- [excel-data-work](excel-data-work/SKILL.md)
-- [freelancing-work](freelancing-work/SKILL.md)
-- [hindi-typing](hindi-typing/SKILL.md)
-- [multilingual-pdf](multilingual-pdf/SKILL.md)
-- [outlier-work](outlier-work/SKILL.md)
-- [real-background](real-background/SKILL.md)
-- [real-voice](real-voice/SKILL.md)
-- [realistic-human](realistic-human/SKILL.md)
-- [self-learning](self-learning/SKILL.md)
-- [skills-marketplace](skills-marketplace/SKILL.md)
-- [study-video](study-video/SKILL.md) — study video with a natural Hindi voice
-- [teach-team-skills](teach-team-skills/SKILL.md)
-- [team-building](team-building/SKILL.md)
-- [trading-report](trading-report/SKILL.md)
-- [us-audience-instagram](us-audience-instagram/SKILL.md)
-- [us-audience-youtube](us-audience-youtube/SKILL.md)
-- [video-editing](video-editing/SKILL.md)
+- **exam-pdf** — Hindi + English study PDF (GA/Current/Computer),
+  sahi Devanagari ke saath, har page render jaanch
+- **exam-mock** — ek HTML file me mock test, Final Submit + accuracy
+  + graph + solution, timing har sawal ke aage
+- **study-video** — natural Hindi voice me study/kahani video,
+  normal insaan ki raftaar, zyada slow kabhi nahi
+- **hindi-typing** — Devanagari typing practice, exam layout,
+  speed/galti ke niyam, typing app jaanch
+- **freelancing-work** — WFH application, sachhi profile, referral
+  pehle, test khud, submit marzi se, kaam kaam-chalau kabhi nahi
+- **trading-report** — paper trading ki roz ki report, no forced
+  trade, wajah samajh aane wali bhasha me, replay backtest
+- **ai-team-workflow** — aath free AI assistant, do round
+  best-se-best, final jaanch apni, seekh note me pakki
+- **us-audience-youtube** — US audience ke liye video: packaging
+  pehle, hook/loop kahani, seedhi English + caption, brand deal
+  rate/pitch, AI + sponsor disclosure pakka
+- **us-audience-instagram** — US audience ke liye Instagram page:
+  reel hook pehle 3 second, sends signal, caption search shabd +
+  5 hashtag, US shaam schedule, Trial Reels, brand/UGC rate,
+  AI label pakka
+- **outlier-work** — Outlier Hindi/voice kaam: interview taiyaari,
+  quality niyam, AI se wajah likhwana mana, payment cycle
+- **skills-marketplace** — AI agent skills bundle bana kar bechna:
+  keemat, listing, payout, copy se bachaav, DMCA complaint
+- **excel-data-work** — Excel/Sheets data kaam: cleaning, formula,
+  PivotTable, Power Query, dashboard, delivery jaanch
+- **english-teaching** — ANKIT ko English sikhana: roz phrase,
+  shadowing, grammar, PYQ vocab, narmi se galti sudhaar
+- **video-editing** — video edit: hook, cut, caption, awaaz, rang,
+  thumbnail, export, free tools se, AI label pakka
 
-## How to use
+- **multilingual-pdf** — client ki bhasha + English PDF, sahi
+  script/font/disha (RTL alag engine), anuvaad jaanch ke saath
+- **ai-character** — ek hi AI character har video me ek jaisa:
+  character sheet, reference photo, fixed prompt, kapde/awaaz
+  consistency, AI label pakka
+- **realistic-human** — AI character bilkul real insaan jaisa:
+  skin pores/SSS, aankh catchlight, haath pose, saans/micro-
+  harkat, awaaz rukna, lip-sync, ek roshni source, AI label pakka
+- **real-background** — video background aur 360 mahaul real:
+  environment bible, depth/parallax teen parat, ek roshni-
+  parchhai-reflection, camera move khatra kram, flicker ilaaj,
+  360 seam/pole/horizon, AI label pakka
+- **real-voice** — AI awaaz bilkul real insaan ke bolne jaisi:
+  script boli jaisa, saans-tukde, badalta rukna, sur/zor/
+  raftaar, filler 1-2, bhaav dheere, hansi jagah par,
+  Hinglish dhancha, license jaal (edge-tts kamai me saaf nahi,
+  Kokoro/Chatterbox saaf), clone sirf ijazat se, AI label pakka
 
-Open any skill's `SKILL.md` above and follow the instructions in that file. Each file starts with a `name` and `description` so assistants can identify when to use it.
+- **character-consistency** — har character ki pehchan,
+  voice aur activity har video me same: character pack ek
+  folder ek version, master photo se hamesha banao (pichhle
+  shot se nahi), saved voice ID+setting, ek pehchan wali
+  harkat har video me, drift jaanch+log, AI label pakka
 
-Everything is made with free tools. Content is written in my own words.
+- **self-learning** — bina bole nayi skill khud seekhna:
+  atkaav/dohraai galti/purani jaankari par trigger, purani
+  notes pehle, official docs + GitHub repository jaanch,
+  promotion niyam (andaaza skill nahi), note usi din, skill
+  test karke istemaal, free only, report hamesha
+
+- **team-building** — naye free AI assistant dhoondhna,
+  jaanchna (free sach/kami/privacy/referral), apne test se
+  chunna, team me jodna aur kaam karwana, boss ek
+
+- **ai-company** — team ko company jaise chalana: ANKIT maalik,
+  Dost boss, ChatGPT/Gemini director, baaki manager, naye worker;
+  post-wise kaam, report format, jaanch, promotion/appraisal,
+  chhota kaam seedha sahi haath ko
+
+- **teach-team-skills** — sabko sikhane wali skill: boss teacher
+  har assistant ko har skill sikhaye — pehle jaanch, chhote
+  hisse, level 0-5, namuna + sahara ghatao, ishara seedhi,
+  apne shabdon me samjhao, dhokha sawal, dobara yaad; khud
+  seekhna bhi sabko; ChatGPT/Gemini/Claude director, do round
+  + fresh-session test saboot, final jaanch boss ki
+
+- **browser-verification** — Cloudflare/human check se sahi
+  nipatna: ek signed-in session, dheere kaam, clearance
+  cookie bacha kar, check aaye to shaanti se ek click, loop
+  wajah jaanch; solver/stealth/proxy bypass mana
+
+Niyam: jo naya seekho, usi din sambandhit skill aur note me jodo.
+Kaam shuru karne se pehle sambandhit skill padho.
