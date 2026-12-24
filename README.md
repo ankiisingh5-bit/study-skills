@@ -4,7 +4,7 @@ Kaam ke pakke tareeke (skills), taaki har baar wahi sahi kaam ho aur
 purani galti dobara na ho. Sab free tools se banta hai, content apne
 shabdon me likha jata hai, private jaankari inme nahi hai.
 
-Kul 34 skills (24 Dec 2026).
+Kul 35 skills (24 Dec 2026).
 
 - **exam-pdf** — Hindi + English study PDF (GA/Current/Computer),
   sahi Devanagari ke saath, har page render jaanch
@@ -147,3 +147,6 @@ Kul 34 skills (24 Dec 2026).
 
 Niyam: jo naya seekho, usi din sambandhit skill aur note me jodo.
 Kaam shuru karne se pehle sambandhit skill padho.
+- **revision-system** — padha hua exam tak yaad: active recall +
+  spacing (rereading kamzor), Day 0/1/3/7/14 kram, galti wala
+  agle din, due list script
