@@ -1,66 +1,213 @@
 ---
 name: ai-team-workflow
-description: 'Aath free AI assistant aur GitHub Copilot Free ki team se kaam karwana do round best-se-best tareeke se. Use when PDF, content, MCQ mock ya video team se cross-check karwa kar banana ho. Do not use private jaankari team ko dene ke liye.'
+description: 'Das assistant ki team se final kaam karwana bina niyam bhoole — kaam shuru hote hi gate ledger, Round 1 me sab 10 ka best, Round 2 me sab 10 ka isse-bhi-best cross-check, phir boss ki final jaanch. Use when GA/Current/Computer PDF, video, MCQ/mock, sellable/client/public final material, ya ANKIT ke kahe team/updated hisaab wala deliverable bane. Do not use private jaankari team ko dene, adhoore gate ko final kehne, ya bina ANKIT ki saaf chhoot kisi assistant ko chhodne ke liye.'
 ---
 
-# AI Team Workflow Skill
+# AI Team Workflow — 10 assistant, 2 round, gate bina final nahi
 
-## Team
-Aath saathi: Claude, Gemini, ChatGPT, Outlier, Perplexity, NotebookLM,
-DeepSeek, Canva — sab free plan. Boss ek hi hai: kaam baantna, check
-karna aur final faisla usi ka. Koi saathi alag nahi karna, sab add rahenge.
-Paid plan tabhi jab kamai shuru ho aur saaf haan mile; tab tak free.
-Free hai, unlimited nahi — limit khatm ho to dusra free haath use karo.
+## Pakka niyam (ANKIT, 23–24 Dec 2026)
+Jo kaam chal raha hai use bhoolna nahi hai. Team-gated
+deliverable ka matlab hai:
 
-## Har kaam ka pakka tareeka
-1. Kaam shuru karne se pehle sambandhit purani notes poori padho.
-2. Sab aathon ko kaam do, sabse cross-check karwao.
-3. Har ek se kaho "isse bhi accha ban sakta hai to banao".
-4. Best ban jaye to dusra round: phir sabse ek-ek karke "aur best
-   banao, isse bhi best ban sakta hai to banao" kaho.
-5. Portion/kaam ke bahar ke sujhaav hatao, kya chhoda saaf batao.
-6. Final khud jaanch karke do — team ka jawab seedha submit/publish
-   kabhi nahi. Taiyaar kaam ke saath plain bhasha me samjhao kya hai
-   aur kyun, taaki cross-check karke seekh sake.
-7. Ye system hamesha ke liye hai, dobara batana na pade. Har kaam
-   yahin se shuru hota hai.
+1. **Round 1:** sab **10 assistant** apna best dein.
+2. Boss unki baat mila kar behtar candidate banaye.
+3. **Round 2:** wahi candidate sab **10 assistant** ko
+   dobara jaye — "isse bhi best banao; galti, kami, trap
+   aur behtar tareeka batao."
+4. Boss har sujhaav ka faisla likhe, final candidate khud
+   jaanche, tabhi **FINAL** bole.
 
-## Privacy aur suraksha
-- Private jaankari team ko kabhi nahi: parivaar, sehat, document/ID,
-  bank, password/OTP, kisi ka personal mamla, trading ka asal data.
-  Sirf kaam ka topic/sawal apne shabdon me do.
-- Source material ki file ya account access team ko kabhi nahi.
-- Data-training wali setting jahan mile band rakho.
-- Koi tool paisa/card/trial maange to wahi ruko aur batao.
+Ek bhi assistant, ek bhi round, ya boss jaanch baaki ho to
+kaam **INCOMPLETE** hai. Apni jaanch team ki jagah nahi
+legi; purani file sudhaarna, jaldi hona, assistant slow
+hona, ya "sab wahi bolenge" — koi bhi chhoot nahi hai.
+Chhoot sirf ANKIT ke saaf shabdon se milegi aur ledger me
+tareekh ke saath likhi jayegi. Chuppi, purani haan, ya
+samay ka dabav chhoot nahi hai.
 
-## Seekh-na-bhoolne ke niyam
-1. Jo seekho usi din note file me likho; sirf chat me bolna seekhna nahi.
-2. Seekhne se pehle purani notes padho, wahi galti dobara na ho.
-3. Har seekh ke saath: kahan se seekha, kitna cover, kya baaki.
-4. Seekhi baat kaam me use karo; use na ho to seekh sirf kagaz hai.
-5. Diya hua thread background me chalate raho, chupchaap band mat karo;
-   band karna ho to pehle batao.
-6. Mahine me ek baar purani seekh notes dobara padho aur update karo.
-7. Nayi baat aaye to pehle us topic ki saari purani notes padho, phir kaam.
+## Kaun sa kaam gate me aayega
+Gate pakka lagega:
+- GA/Current/Computer ki PDF, video, MCQ aur mock.
+- Bechne/client ko dene/public karne wala final material.
+- ANKIT jis kaam ko team se, sab assistant se, ya updated
+  hisaab se dobara karne ko kahe.
+- Shak ho ki final deliverable hai ya nahi — gate lagao.
 
-## Nauvaan haath — GitHub Copilot Free
-- Copilot Free team ka code wala haath hai: 2,000 completion/mahina,
-  chat + agent mode limited (AI credit allowance aprakashit, Jun 2026
-  se premium request band), model auto selection hi, card nahi.
-- Kaam: PDF/mock/video ka code, freelancing script/portfolio,
-  typing app feature. Fact/answer key/Hindi matra Copilot ke
-  sujhaav se final kabhi nahi — jaanch boss ki hi hogi.
-- Private/source/client asal data Copilot ko kabhi nahi, baaki
-  team jaisa hi niyam. Privacy setting (public code sujhaav, data
-  improvement) band rakhni hai.
-- Limit bachao: agent mode ek saaf kaam ek baar me, padhne ke
-  samay sujhaav snooze. Limit khatm to agle mahine ki 1 tareekh
-  tak ruko. Paid Pro kabhi nahi bina kamai + saaf haan ke.
+Roz ki ek-line baat, status jawab, ya sirf jaankari dena
+deliverable nahi hai. Par use "final material" keh kar
+gate se bahar nahi nikala jayega. Chhota kaam seedha sahi
+haath ko ja sakta hai; team-gated final kabhi nahi.
 
-## Baat-cheet ka tareeka
-- Roman Hinglish me baat karo, Devanagari sirf study material/MCQ me.
-- Chup ya ek-line jawab nahi; planning/pareshani me poori maujoodgi.
-- Galat ho to saaf batao, sahi padhe to credit do. Andaaza ko
-  guarantee mat banao. Aankda do to saal/jagah/source label karo.
-- Ek samay par student ek kaam kare; baaki saare thread peeche
-  chalate raho, koi thread chupchaap mat chhodo.
+## Team — sab 10, har ek ka review lens
+1. **Claude** — likhai, tark, structure, quality.
+2. **ChatGPT** — planning, draft, aam galti aur saaf bhasha.
+3. **Gemini** — lambi jaankari, media/content disha.
+4. **Perplexity** — khoj aur source ke saath fact.
+5. **NotebookLM** — diye gaye source ke andar rehna.
+6. **DeepSeek** — reasoning, hisaab, dusri raay.
+7. **Canva** — design, look, page/thumbnail saafai.
+8. **Outlier Playground** — alag model ki dusri raay.
+9. **Copilot** — code, format, file structure; uski
+   seema ke hisaab se kaam, par gate se bahar nahi.
+10. **Manus** — cloud computer par file/kaam ki asal jaanch.
+
+Post badi ho ya chhoti, gate me sab barabar zaroori hain.
+Koi assistant kisi hisse me kamzor ho to use wahi hissa
+do jo woh jaanch sakta hai; "ye uska kaam nahi" keh kar
+round gayab nahi hoga. Copilot GitHub na khol paye to
+zaroori content paste-packet me do. Baar-baar verification
+mat karo; atke to ledger me **blocked** likho, ANKIT ko
+link + paste wala text do, aur final roko.
+
+## Gate ledger — yaad nahi, likha saboot
+Kaam shuru karne se pehle, draft se bhi pehle, ledger
+banao. Bina ledger kaam shuru hi nahi hoga.
+
+- Template: `assets/team-gate-ledger.json`
+- Jaanch: `scripts/check_team_gate.py`
+- Ledger kaam ki hidden/work jagah rakho; private detail
+  public skill/GitHub me kabhi nahi.
+- Har assistant ka jawab aate hi usi samay ledger update
+  karo. Chat band ho, din badle, ya kaam ruke — dobara
+  shuru ledger se hoga, dimaag ki yaad se nahi.
+- Ledger me ho: kaam, deliverable, version, source/portion,
+  acceptance criteria, har assistant ke Round 1/2 status,
+  saboot (chat/file/report ka hawala), mile sujhaav ka
+  faisla, boss final jaanch, aur chhoot ho to ANKIT ke
+  exact shabd + tareekh.
+- Status sirf ye: `pending`, `sent`, `received`,
+  `reviewed`, `blocked`. `reviewed` tabhi jab jawab padh
+  kar sujhaav ka faisla likha gaya ho. Sirf "confirm",
+  "ok", ya bina padhe tick review nahi hai.
+
+## Kaam ka kram — state badle bina aage nahi
+### 0. Intake aur definition of done
+1. Sambandhit skill, topic file aur purani notes poori padho.
+2. Source, portion/seema, bhasha, format, sahi level aur
+   final jaanch pehle likho. "Best" ka matlab pehle tay ho.
+3. Ledger banao, version `candidate-v1` rakho.
+4. Privacy packet banao: sirf kaam ka topic/sawal apne
+   shabdon me. Teacher ki file/access, private/family/
+   trading/document/bank detail, password/OTP kabhi nahi.
+
+### 1. Round 1 — sabka best
+1. Sab 10 ko ek jaisa saaf packet do: kaam, source-seema,
+   acceptance criteria, output shape, mana baatein.
+2. Har ek se maango: best draft/raay, galti/trap, source
+   ya saboot, aur kya pakka nahi hai.
+3. Jawab aate hi ledger me `received`; padh kar sujhaav
+   ka faisla likho, tab `reviewed`.
+4. 10/10 Round 1 reviewed hue bina synthesis final nahi.
+
+### 2. Synthesis — boss candidate banaye
+1. Sujhaav mila kar candidate banao. Har bada sujhaav:
+   `accepted`, `rejected`, ya `needs-source` — wajah ke saath.
+2. Takraav vote se nahi, source/asal test se suljhao.
+   Das assistant ek hi galti kar sakte hain.
+3. Portion/kaam ke bahar ki baat hatao aur ledger me likho.
+4. Candidate ko naya version do; Round 2 me wahi version
+   sabko jayega, alag-alag purane draft nahi.
+
+### 3. Round 2 — isse bhi best
+1. Sab 10 ko candidate + acceptance criteria do.
+2. Har ek se adversarial review maango: "Galti dhoondho,
+   kami batao, isse bhi best banao; kuch badalna na ho to
+   wajah ke saath no-change bolo."
+3. Har jawab padho, faisla likho, tabhi `reviewed`.
+4. Bada badlaav aaye to candidate version badlo. Fact,
+   structure, answer key, script ya design ka bada
+   badlaav Round 2 ko purana kar deta hai — prabhavit
+   review dobara; jad badli ho to poora Round 2 dobara.
+   Sirf spelling/layout ki chhoti saafai boss jaanch me
+   likh kar chal sakti hai.
+
+### 4. Boss final jaanch aur delivery
+1. Gate script chalao. Script FAIL bole to final shabd
+   istemaal hi mat karo.
+2. Boss khud jaanche: fact/source, Hindi matra, answer
+   key, duplicate, level, page/render, awaaz/video,
+   file khulna — jo deliverable par lage.
+3. ANKIT ko report me saboot do: Round 1 10/10, Round 2
+   10/10, bade badlaav, kya chhoda, kya ab bhi pakka nahi.
+4. Taiyaar kaam plain bhasha me samjhao — kya hai, kyun
+   hai, kaise check hua — taaki ANKIT cross-check kar sake.
+
+## Atke to kya hoga — fail-closed
+- Limit, captcha, login, file na khulna, jawab na aana:
+  status `blocked`, wajah aur agla kadam ledger me.
+- ANKIT ko turant batao kaun baaki hai. Link/paste chahiye
+  to sirf wahi do; aage ka kaam boss sambhale.
+- Urgent ho to adhoora kaam sirf **DRAFT — gate baaki**
+  likh kar diya ja sakta hai, ANKIT ke kehne par. Use
+  final, complete, ya updated-final kabhi mat bolo.
+- Assistant badal kar dusra haath laana 10 ki ginti poori
+  nahi karta, jab tak ANKIT team badalne ki haan na de.
+- Paid plan, naya account, card/trial gate ke naam par
+  kabhi nahi. Free seema me raho; referral/privacy niyam
+  pehle rahenge.
+
+## Bhoolne wale bahane — pehchan aur jawab
+| Bahana | Sach |
+|---|---|
+| "Maine khud check kar liya" | Boss jaanch zaroori hai, team gate ki jagah nahi. |
+| "Purani PDF hi sudhaari hai" | Naya version = naya gate. |
+| "Assistant slow/atka hai" | Blocked likho, final roko, ANKIT ko batao. |
+| "Copilot nahi khul raha" | Paste-packet do; na ho to blocked, gayab nahi. |
+| "Chhota change hai" | Final deliverable hai to gate lagega. |
+| "Sab same bolenge" | Round ka kaam hi alag galti pakadna hai. |
+| "Pehle bhi aise diya tha" | Purani galti niyam nahi banti. |
+| "Time kam hai" | Draft do, final ka jhooth mat bolo. |
+
+## Privacy aur seema
+- Team ko sirf kaam ka packet; private jaankari, teacher
+  batch access/file, account/password/OTP, asal trading
+  data kabhi nahi.
+- Team ka jawab seedha submit/publish/bahar kabhi nahi.
+- Fact/answer key/Hindi matra/paisa/tareekh boss source
+  se jaanche tabhi final.
+- Free tools only; paid/course/subscription bina ANKIT ki
+  saaf haan kabhi nahi.
+
+## Repository seekh (24 Dec 2026 jaanch)
+- **addyosmani/agent-skills** (~126,536 taare, MIT) —
+  define→plan→build→verify→review→ship, har skill me
+  verification gate aur anti-rationalization; definition
+  of done kaam se pehle. Seekh: "best" pehle likho, bahane
+  pehle se band karo. Install nahi; coding pack hai, hamari
+  padhai/team par tareeka apne shabdon me lagaya.
+- **mixxan05/agent-loops** (5 taare, MIT, naya) — state
+  Git/Markdown file me, worker ke baad independent verifier,
+  gate dobara chalana, missing verdict = FAIL, atkaav par
+  human escalation. Seekh: fail-closed ledger. Khatra:
+  bahut naya/chhota repo, coding CLI ke liye; install nahi.
+- **ythx-101/agent-sop** (74 taare, MIT) — cross-vendor
+  independent review, VERDICT/BLOCKING/SUGGESTED/EVIDENCE,
+  claims ke liye saboot, human signoff bina ship nahi.
+  Seekh: review ka output shape aur saboot. Khatra: chhota
+  repo, coding-agent SOP; install nahi.
+- **langchain-ai/langgraph** (MIT) — state, checkpoint,
+  interrupt aur resume ka dhancha. Seekh: kaam ki haalat
+  likhi rahe, ruke to wahi se chale. Khatra: install/API
+  key/server kharcha; abhi ledger file kaafi hai.
+- **crewAIInc/crewAI** (MIT) — task ke saath expected
+  output, guardrail aur human input. Seekh: har assistant
+  ko output shape pehle do. Khatra: framework/API key aur
+  autonomous delegation hamare boss-relay niyam se alag;
+  install nahi.
+- Mana: bina jaanche install, API key/account kharcha,
+  assistant ko khud publish/submit karne dena, gate ko
+  sirf prompt me likh kar saboot na rakhna.
+
+## Changelog
+- **24 Dec 2026:** GA Day 2 PDF v2 boss ne khud check karke
+  de di, 10 assistant cross-check nahi hua. ANKIT ne pakda.
+  Sudhaar: team 8/9 se sahi 10, ledger pehle, 10x2 gate,
+  fail-closed final, blocked/chhoot ka likha saboot, gate
+  script. Purani galti chhupani nahi — yahi is skill ki jad hai.
+
+## Kadwa sach
+Ledger aur script bhoolna mushkil karte hain, namumkin
+nahi. Asal kasauti agla deliverable hai: ledger pehle bane,
+10/10 dono round saboot ke saath hon, aur adhoora kaam
+final keh kar na jaye. Wahi hua to skill seekhi; warna
+kagaz hi rahi.
