@@ -1,5 +1,7 @@
 # Study Skills — 39 AI Agent Skills for Exam Prep, Freelancing & Content
 
+[![Skills: 39](https://img.shields.io/badge/skills-39-blue)](#skills-khetron-me-baanti-hui) [![Licence: free to learn](https://img.shields.io/badge/licence-free%20to%20learn-green)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/ankiisingh5-bit/study-skills?style=social)](https://github.com/ankiisingh5-bit/study-skills/stargazers)
+
 **Turn your AI assistant into a trained worker: 39 ready-made skills
 (SKILL.md) for Indian exam preparation, Hindi + English study PDFs,
 mock tests, freelancing, US-audience YouTube/Instagram content, and
@@ -25,11 +27,15 @@ Kul **39 skills** (25 Dec 2026).
 
 ## Kaise use karein
 
-1. Jo skill chahiye, uska folder kholo aur `SKILL.md` padho.
-2. Apne AI assistant ko wo file do (Claude, ChatGPT, Gemini ya koi
-   bhi agent jo SKILL.md format samajhta ho).
-3. Skill ke niyam ke hisaab se kaam karwao — har skill me "kab use
-   karein, kab nahi" saaf likha hai.
+Pehli baar ke liye bas ye teen kadam:
+
+1. **Skill chuno** — neeche ki suchi se apne kaam wala folder kholo aur uski `SKILL.md` file padho.
+2. **Assistant ko do** — wahi file apne AI assistant ko de do (Claude, ChatGPT, Gemini, ya `SKILL.md` samajhne wala koi bhi agent).
+3. **Kaam saaf batao** — apna kaam ek-do vaakya me likho; skill ke niyam sahi tareeka khud chunenge. Har skill me "kab use karein, kab nahi" pehle se saaf likha hai.
+
+Chhota udaharan: "exam-mock skill se Class 10 Maths ka 20 sawal wala mock banao, jawab aakhir me alag do."
+
+Kaam ki lage to upar star kar do, taaki doosre seekhne wale bhi is repository tak pahunch sakein.
 
 ## Skills, khetron me baanti hui
 
