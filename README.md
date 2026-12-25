@@ -1,8 +1,8 @@
-# Study Skills — 39 AI Agent Skills for Exam Prep, Freelancing & Content
+# Study Skills — 40 AI Agent Skills for Exam Prep, Freelancing & Content
 
-[![Skills: 39](https://img.shields.io/badge/skills-39-blue)](#skills-khetron-me-baanti-hui) [![Licence: free to learn](https://img.shields.io/badge/licence-free%20to%20learn-green)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/ankiisingh5-bit/study-skills?style=social)](https://github.com/ankiisingh5-bit/study-skills/stargazers)
+[![Skills: 40](https://img.shields.io/badge/skills-40-blue)](#skills-khetron-me-baanti-hui) [![Licence: free to learn](https://img.shields.io/badge/licence-free%20to%20learn-green)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/ankiisingh5-bit/study-skills?style=social)](https://github.com/ankiisingh5-bit/study-skills/stargazers)
 
-**Turn your AI assistant into a trained worker: 39 ready-made skills
+**Turn your AI assistant into a trained worker: 40 ready-made skills
 (SKILL.md) for Indian exam preparation, Hindi + English study PDFs,
 mock tests, freelancing, US-audience YouTube/Instagram content, and
 running a team of AI assistants — each one written from real daily
@@ -12,7 +12,7 @@ Har skill ek pakka kaam ka tareeka hai, taaki har baar wahi sahi kaam
 ho aur purani galti dobara na ho. Sab free tools se banta hai,
 content apne shabdon me likha hai, private jaankari inme nahi hai.
 
-Kul **39 skills** (25 Dec 2026).
+Kul **40 skills** (25 Dec 2026).
 
 ## Kis ke kaam ki hai ye repository
 
@@ -39,7 +39,7 @@ Kaam ki lage to upar star kar do, taaki doosre seekhne wale bhi is repository ta
 
 ## Skills, khetron me baanti hui
 
-### Padhai / Exam (7)
+### Padhai / Exam (8)
 - **exam-pdf** — Hindi + English study PDF, sahi Devanagari, har
   page render jaanch
 - **exam-mock** — ek HTML file me mock test: Final Submit,
@@ -53,6 +53,7 @@ Kaam ki lage to upar star kar do, taaki doosre seekhne wale bhi is repository ta
   kram, galti wala agle din wapas
 - **multilingual-pdf** — client ki bhasha + English PDF, sahi
   script/font/disha, anuvaad jaanch ke saath
+- **zoom-class** — live Zoom class kholna, host approval ke baad hi admit, class ke baad notes aur students ke liye PDF
 
 ### Kamai / Freelancing (9)
 - **freelancing-work** — WFH application, sachhi profile, referral
