@@ -40,6 +40,7 @@ Jab ANKIT bole "webinar attend karo", "Zoom class suno", ya koi online class/web
 1. Usi din ANKIT ko Roman Hinglish me ek-ek cheez samjhao: kya bola gaya, ANKIT ke har sawal ka jawab, kya choota, aage kya karna hai.
 2. Notes note-file me save karo: kahan se suna, kitna cover hua, kya baaki hai — coverage hamesha sach.
 3. Class se nikle kaam (deadline, form, taiyaari) reminder me daal do taaki bhool na jaye.
+4. Notes itne saaf rakho ki baad me padh kar poori class yaad aa jaye: main baatein kram me, niyam/dates alag, sawal-jawab alag, choota hissa saaf likha hua.
 
 ## Niyam (kabhi mat todo)
 - Mic-camera hamesha band, jab tak ANKIT khud kholne ko na bole.
